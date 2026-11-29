@@ -1,7 +1,7 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-11-29T05:42:37",
+    "generado": "2026-11-29T16:43:46",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
     "total_eventos": 293
   },
@@ -2288,6 +2288,19 @@
       ]
     },
     {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Caribes de Anzoátegui vs Águilas del Zulia",
+      "local": "Caribes de Anzoátegui",
+      "visitante": "Águilas del Zulia",
+      "fecha": "2026-11-29",
+      "hora": "20:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Eredivisie",
       "ronda": null,
@@ -2481,19 +2494,6 @@
         "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO",
         "LaLiga TV M2",
         "LaLiga TV M4"
-      ]
-    },
-    {
-      "deporte": "Béisbol",
-      "competicion": "LVBP",
-      "ronda": null,
-      "evento": "Caribes de Anzoátegui vs Águilas del Zulia",
-      "local": "Caribes de Anzoátegui",
-      "visitante": "Águilas del Zulia",
-      "fecha": "2026-11-29",
-      "hora": "21:00",
-      "canales": [
-        "BeisbolPlay"
       ]
     },
     {
@@ -3699,7 +3699,8 @@
       "hora": "19:00",
       "canales": [
         "M+ LALIGA 2 (M57 O112)",
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV M2"
       ]
     },
     {
@@ -3712,7 +3713,8 @@
       "fecha": "2026-12-01",
       "hora": "19:00",
       "canales": [
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV Bar"
       ]
     },
     {
@@ -3916,7 +3918,8 @@
       "fecha": "2026-12-01",
       "hora": "21:00",
       "canales": [
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV Bar"
       ]
     },
     {
@@ -3930,7 +3933,8 @@
       "hora": "21:00",
       "canales": [
         "M+ LALIGA 4 (M168 O417)",
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV M5"
       ]
     },
     {
@@ -3944,7 +3948,8 @@
       "hora": "21:00",
       "canales": [
         "M+ LALIGA 3 (M167 O123)",
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV M4"
       ]
     },
     {
@@ -3959,7 +3964,8 @@
       "canales": [
         "M+ LALIGA 2 (M57 O112)",
         "M+ Liga de Campeones 2 (M61 O117)",
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV M3"
       ]
     },
     {
