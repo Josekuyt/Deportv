@@ -1,556 +1,11 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-11-30T20:49:48",
+    "generado": "2026-12-01T14:23:21",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 172
+    "total_eventos": 230
   },
   "eventos": [
-    {
-      "deporte": "Fútbol",
-      "competicion": "Torneo Federal A",
-      "ronda": null,
-      "evento": "Olimpo vs Douglas Haig",
-      "local": "Olimpo",
-      "visitante": "Douglas Haig",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "LPF Play (plan plus)"
-      ]
-    },
-    {
-      "deporte": "Béisbol",
-      "competicion": "LVBP",
-      "ronda": null,
-      "evento": "Bravos de Margarita vs Navegantes del Magallanes",
-      "local": "Bravos de Margarita",
-      "visitante": "Navegantes del Magallanes",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "BeisbolPlay"
-      ]
-    },
-    {
-      "deporte": "Pádel",
-      "competicion": "México Major",
-      "ronda": null,
-      "evento": "Final Femenina Premier Padel Tour",
-      "local": null,
-      "visitante": null,
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "Red Bull TV",
-        "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)",
-        "M+ Deportes (63)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Cleveland Cavaliers vs Miami Heat",
-      "local": "Cleveland Cavaliers",
-      "visitante": "Miami Heat",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Toronto Raptors vs Denver Nuggets",
-      "local": "Toronto Raptors",
-      "visitante": "Denver Nuggets",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Detroit Pistons vs Orlando Magic",
-      "local": "Detroit Pistons",
-      "visitante": "Orlando Magic",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "New York Knicks vs Atlanta Hawks",
-      "local": "New York Knicks",
-      "visitante": "Atlanta Hawks",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Portland Trail Blazers vs New Orleans Pelicans",
-      "local": "Portland Trail Blazers",
-      "visitante": "New Orleans Pelicans",
-      "fecha": "2026-11-30",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": null,
-      "evento": "Panamá vs Bahamas",
-      "local": "Panamá",
-      "visitante": "Bahamas",
-      "fecha": "2026-11-30",
-      "hora": "00:10",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga Colombiana",
-      "ronda": "Cuadrangulares Semifinales",
-      "evento": "Medellín vs Once Caldas",
-      "local": "Medellín",
-      "visitante": "Once Caldas",
-      "fecha": "2026-11-30",
-      "hora": "00:30",
-      "canales": [
-        "RCN Nuestra Tele"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Primera División Argentina",
-      "ronda": "1/4 de Final",
-      "evento": "Boca Juniors vs Gimnasia LP",
-      "local": "Boca Juniors",
-      "visitante": "Gimnasia LP",
-      "fecha": "2026-11-30",
-      "hora": "00:30",
-      "canales": [
-        "Fanatiz (Ver en directo)",
-        "M+ Vamos 2 (51)",
-        "M+ Liga de Campeones (M60 O115)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": null,
-      "evento": "Puerto Rico vs Uruguay",
-      "local": "Puerto Rico",
-      "visitante": "Uruguay",
-      "fecha": "2026-11-30",
-      "hora": "01:10",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NCAA",
-      "ronda": null,
-      "evento": "Norfolk State vs Washington Athletics",
-      "local": "Norfolk State",
-      "visitante": "Washington Athletics",
-      "fecha": "2026-11-30",
-      "hora": "01:30",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA AmeriCup",
-      "ronda": "Pre-Qualifiers",
-      "evento": "Nicaragua vs Jamaica",
-      "local": "Nicaragua",
-      "visitante": "Jamaica",
-      "fecha": "2026-11-30",
-      "hora": "02:00",
-      "canales": [
-        "FIBA YouTube"
-      ]
-    },
-    {
-      "deporte": "Pádel",
-      "competicion": "México Major",
-      "ronda": null,
-      "evento": "Final Masculina Premier Padel Tour",
-      "local": null,
-      "visitante": null,
-      "fecha": "2026-11-30",
-      "hora": "02:00",
-      "canales": [
-        "Red Bull TV",
-        "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)",
-        "M+ Deportes (63)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga MX",
-      "ronda": "1/4 de Final",
-      "evento": "Chivas Guadalajara vs Pachuca",
-      "local": "Chivas Guadalajara",
-      "visitante": "Pachuca",
-      "fecha": "2026-11-30",
-      "hora": "02:07",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol Americano",
-      "competicion": "NFL",
-      "ronda": "Liga Regular",
-      "evento": "Cleveland Browns vs Las Vegas Raiders",
-      "local": "Cleveland Browns",
-      "visitante": "Las Vegas Raiders",
-      "fecha": "2026-11-30",
-      "hora": "02:20",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "Mediaset Infinity",
-        "DAZN 2 (M73)",
-        "Cuatro"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Golden State Warriors vs Los Angeles Clippers",
-      "local": "Golden State Warriors",
-      "visitante": "Los Angeles Clippers",
-      "fecha": "2026-11-30",
-      "hora": "02:30",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Sacramento Kings vs Minnesota Timberwolves",
-      "local": "Sacramento Kings",
-      "visitante": "Minnesota Timberwolves",
-      "fecha": "2026-11-30",
-      "hora": "03:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Premier League Ucrania",
-      "ronda": null,
-      "evento": "FC Kudrivka vs Metalist 1925 Kharkiv",
-      "local": "FC Kudrivka",
-      "visitante": "Metalist 1925 Kharkiv",
-      "fecha": "2026-11-30",
-      "hora": "12:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Europeo Sub-19 Femenino",
-      "ronda": null,
-      "evento": "España vs Italia",
-      "local": "España",
-      "visitante": "Italia",
-      "fecha": "2026-11-30",
-      "hora": "13:30",
-      "canales": [
-        "SeFutbol YouTube"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "FIFA Mundial Sub-17",
-      "ronda": "1/16 de Final",
-      "evento": "España vs Uzbekistán",
-      "local": "España",
-      "visitante": "Uzbekistán",
-      "fecha": "2026-11-30",
-      "hora": "16:30",
-      "canales": [
-        "Teledeporte",
-        "RTVE Play"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Premier League Ucrania",
-      "ronda": null,
-      "evento": "Shakhtar Donetsk vs FSC Bukovyna Chernivtsi",
-      "local": "Shakhtar Donetsk",
-      "visitante": "FSC Bukovyna Chernivtsi",
-      "fecha": "2026-11-30",
-      "hora": "17:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Finlandia vs Estonia",
-      "local": "Finlandia",
-      "visitante": "Estonia",
-      "fecha": "2026-11-30",
-      "hora": "17:30",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "M+ Baloncesto (M66)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Hungría vs Eslovenia",
-      "local": "Hungría",
-      "visitante": "Eslovenia",
-      "fecha": "2026-11-30",
-      "hora": "18:00",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "M+ Baloncesto 3 (M194)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Amistoso Femenino Sub-23",
-      "ronda": null,
-      "evento": "Alemania vs Estados Unidos",
-      "local": "Alemania",
-      "visitante": "Estados Unidos",
-      "fecha": "2026-11-30",
-      "hora": "18:15",
-      "canales": [
-        "German Football YouTube"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Israel vs Letonia",
-      "local": "Israel",
-      "visitante": "Letonia",
-      "fecha": "2026-11-30",
-      "hora": "18:30",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "M+ Baloncesto 5 (M196)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Serie A Italiana",
-      "ronda": null,
-      "evento": "US Lecce vs Atalanta",
-      "local": "US Lecce",
-      "visitante": "Atalanta",
-      "fecha": "2026-11-30",
-      "hora": "18:30",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Nashville Predators vs Ottawa Senators",
-      "local": "Nashville Predators",
-      "visitante": "Ottawa Senators",
-      "fecha": "2026-11-30",
-      "hora": "19:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Alemania vs Polonia",
-      "local": "Alemania",
-      "visitante": "Polonia",
-      "fecha": "2026-11-30",
-      "hora": "19:30",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "M+ Baloncesto 2 (M67)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Croacia vs Holanda",
-      "local": "Croacia",
-      "visitante": "Holanda",
-      "fecha": "2026-11-30",
-      "hora": "20:00",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "M+ Baloncesto 4 (M195)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Serie B Italiana",
-      "ronda": null,
-      "evento": "Catanzaro vs Avellino",
-      "local": "Catanzaro",
-      "visitante": "Avellino",
-      "fecha": "2026-11-30",
-      "hora": "20:30",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": "Fase de Clasificación",
-      "evento": "Francia vs Suecia",
-      "local": "Francia",
-      "visitante": "Suecia",
-      "fecha": "2026-11-30",
-      "hora": "20:30",
-      "canales": [
-        "M+ Baloncesto (M66)",
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "LaLiga Hypermotion",
-      "ronda": null,
-      "evento": "Real Oviedo vs Celta B",
-      "local": "Real Oviedo",
-      "visitante": "Celta B",
-      "fecha": "2026-11-30",
-      "hora": "20:30",
-      "canales": [
-        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
-        "DAZN (Ver en directo)",
-        "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO",
-        "LaLiga TV M2",
-        "LaLiga TV M4"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Serie A Italiana",
-      "ronda": null,
-      "evento": "Cagliari vs AC Milan",
-      "local": "Cagliari",
-      "visitante": "AC Milan",
-      "fecha": "2026-11-30",
-      "hora": "20:45",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "LaLiga TV M3"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "La Liga EA Sports",
-      "ronda": null,
-      "evento": "Espanyol vs Getafe",
-      "local": "Espanyol",
-      "visitante": "Getafe",
-      "fecha": "2026-11-30",
-      "hora": "21:00",
-      "canales": [
-        "DAZN LaLiga (M55 O113)",
-        "DAZN (Ver en directo)",
-        "LaLiga TV Bar"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga portuguesa",
-      "ronda": null,
-      "evento": "Benfica vs FC Famalicão",
-      "local": "Benfica",
-      "visitante": "FC Famalicão",
-      "fecha": "2026-11-30",
-      "hora": "21:15",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga portuguesa",
-      "ronda": null,
-      "evento": "Casa Pia AC vs SC Braga",
-      "local": "Casa Pia AC",
-      "visitante": "SC Braga",
-      "fecha": "2026-11-30",
-      "hora": "21:15",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga Pro Ecuador",
-      "ronda": null,
-      "evento": "Mushuc Runa vs Técnico Universitario",
-      "local": "Mushuc Runa",
-      "visitante": "Técnico Universitario",
-      "fecha": "2026-11-30",
-      "hora": "21:30",
-      "canales": [
-        "Zapping Internacional"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "FIBA Copa Mundial",
-      "ronda": null,
-      "evento": "Chile vs República Dominicana",
-      "local": "Chile",
-      "visitante": "República Dominicana",
-      "fecha": "2026-11-30",
-      "hora": "23:40",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
     {
       "deporte": "Baloncesto",
       "competicion": "FIBA Copa Mundial",
@@ -775,7 +230,8 @@
         "MotoGP Videopass",
         "DAZN (Ver en directo)",
         "DAZN MotoGP (M71 O105)",
-        "M+ Vamos 2 (51)"
+        "M+ Vamos 2 (51)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
@@ -883,7 +339,8 @@
         "MotoGP Videopass",
         "DAZN (Ver en directo)",
         "DAZN MotoGP (M71 O105)",
-        "M+ Vamos 2 (51)"
+        "M+ Vamos 2 (51)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
@@ -898,6 +355,19 @@
       "canales": [
         "Teledeporte",
         "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "U-BT Cluj Napoca vs Elitzur Ramla",
+      "local": "U-BT Cluj Napoca",
+      "visitante": "Elitzur Ramla",
+      "fecha": "2026-12-01",
+      "hora": "16:30",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -940,6 +410,19 @@
       "canales": [
         "OneFootball PPV",
         "German Football YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "BC Montana 2003 vs SBS Ostrava",
+      "local": "BC Montana 2003",
+      "visitante": "SBS Ostrava",
+      "fecha": "2026-12-01",
+      "hora": "18:30",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -1111,6 +594,9 @@
       "fecha": "2026-12-01",
       "hora": "20:00",
       "canales": [
+        "Teledeporte",
+        "RTVE Play",
+        "Esport3 (Cataluña)",
         "TV Canaria",
         "CMM (Castilla-LM)"
       ]
@@ -1139,7 +625,8 @@
       "fecha": "2026-12-01",
       "hora": "20:45",
       "canales": [
-        "EHF TV"
+        "EHF TV",
+        "ETB1ON"
       ]
     },
     {
@@ -1348,7 +835,21 @@
       "hora": "21:00",
       "canales": [
         "DAZN (Ver en directo)",
-        "DAZN 1 (M72)"
+        "DAZN 1 (M72)",
+        "DAZN 1 Bar (M148)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "CONCACAF Women's Championship",
+      "ronda": null,
+      "evento": "Canadá vs México",
+      "local": "Canadá",
+      "visitante": "México",
+      "fecha": "2026-12-01",
+      "hora": "23:00",
+      "canales": [
+        "CONCACAF YouTube"
       ]
     },
     {
@@ -1572,6 +1073,19 @@
       "hora": "02:30",
       "canales": [
         "RCN Nuestra Tele"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "CONCACAF Women's Championship",
+      "ronda": null,
+      "evento": "Estados Unidos vs Jamaica",
+      "local": "Estados Unidos",
+      "visitante": "Jamaica",
+      "fecha": "2026-12-02",
+      "hora": "02:30",
+      "canales": [
+        "CONCACAF YouTube"
       ]
     },
     {
@@ -1827,6 +1341,32 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Sopron Basket vs Benfica CB",
+      "local": "Sopron Basket",
+      "visitante": "Benfica CB",
+      "fecha": "2026-12-02",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "KP Brno vs Magnolia Campobasso",
+      "local": "KP Brno",
+      "visitante": "Magnolia Campobasso",
+      "fecha": "2026-12-02",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Copa de Alemania",
       "ronda": "1/8 de final",
@@ -1926,6 +1466,45 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "TV 1872 Saarlouis vs UZKK Student Niš",
+      "local": "TV 1872 Saarlouis",
+      "visitante": "UZKK Student Niš",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "BCC Castelnuovo Scrivia vs Landerneau Bretagne Basket",
+      "local": "BCC Castelnuovo Scrivia",
+      "visitante": "Landerneau Bretagne Basket",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "CONCACAF Women's Championship",
+      "ronda": null,
+      "evento": "El Salvador vs Costa Rica",
+      "local": "El Salvador",
+      "visitante": "Costa Rica",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "canales": [
+        "CONCACAF YouTube"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Copa del Rey",
       "ronda": "2ª Ronda",
@@ -1956,6 +1535,32 @@
       "deporte": "Baloncesto",
       "competicion": "Eurocup Women",
       "ronda": "Liga Regular",
+      "evento": "ALBA Berlin vs GEAS Basket",
+      "local": "ALBA Berlin",
+      "visitante": "GEAS Basket",
+      "fecha": "2026-12-02",
+      "hora": "19:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Umana Reyer Venice vs TTT Riga",
+      "local": "Umana Reyer Venice",
+      "visitante": "TTT Riga",
+      "fecha": "2026-12-02",
+      "hora": "19:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
       "evento": "Spar Girona vs Rutronik Stars Keltern",
       "local": "Spar Girona",
       "visitante": "Rutronik Stars Keltern",
@@ -1964,6 +1569,32 @@
       "canales": [
         "FIBA YouTube",
         "Esport3 Web"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Villeneuve d'Ascq LM vs Besiktas JK Istanbul",
+      "local": "Villeneuve d'Ascq LM",
+      "visitante": "Besiktas JK Istanbul",
+      "fecha": "2026-12-02",
+      "hora": "20:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": null,
+      "evento": "Manchester Basketball vs BC Bashkimi",
+      "local": "Manchester Basketball",
+      "visitante": "BC Bashkimi",
+      "fecha": "2026-12-02",
+      "hora": "20:00",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -1976,7 +1607,8 @@
       "fecha": "2026-12-02",
       "hora": "20:00",
       "canales": [
-        "Canal Sur"
+        "Canal Sur",
+        "Canal Sur Más"
       ]
     },
     {
@@ -2041,6 +1673,7 @@
       "fecha": "2026-12-02",
       "hora": "20:00",
       "canales": [
+        "Esport3 (Cataluña)",
         "TV Canaria"
       ]
     },
@@ -2279,6 +1912,7 @@
         "M+ #Vamos Bar (307)",
         "DAZN 1 (M72)",
         "DAZN 1 Bar (M148)",
+        "M+ #Vamos Bar 2 (308)",
         "M+ Liga de Campeones (M60 O115)"
       ]
     },
@@ -2325,15 +1959,1153 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "CONCACAF Women's Championship",
+      "ronda": null,
+      "evento": "Panamá vs Haití",
+      "local": "Panamá",
+      "visitante": "Haití",
+      "fecha": "2026-12-02",
+      "hora": "22:30",
+      "canales": [
+        "CONCACAF YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Primera Nacional Argentina",
+      "ronda": "Reducido Semifinal",
+      "evento": "CA Colón vs Tristán Suárez",
+      "local": "CA Colón",
+      "visitante": "Tristán Suárez",
+      "fecha": "2026-12-03",
+      "hora": "00:00",
+      "canales": [
+        "LPF Play (plan plus)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Primera Nacional Argentina",
       "ronda": "Reducido Semifinal",
       "evento": "Deportivo Madryn vs CA Atlanta",
       "local": "Deportivo Madryn",
       "visitante": "CA Atlanta",
-      "fecha": "2026-12-02",
-      "hora": "23:00",
+      "fecha": "2026-12-03",
+      "hora": "00:00",
       "canales": [
         "LPF Play (plan plus)"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Leones del Caracas vs Navegantes del Magallanes",
+      "local": "Leones del Caracas",
+      "visitante": "Navegantes del Magallanes",
+      "fecha": "2026-12-03",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Tigres de Aragua vs Cardenales de Lara",
+      "local": "Tigres de Aragua",
+      "visitante": "Cardenales de Lara",
+      "fecha": "2026-12-03",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Colombiana",
+      "ronda": "Cuadrangulares Semifinales",
+      "evento": "Once Caldas vs Medellín",
+      "local": "Once Caldas",
+      "visitante": "Medellín",
+      "fecha": "2026-12-03",
+      "hora": "00:20",
+      "canales": [
+        "RCN Nuestra Tele"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Minnesota vs Michigan State",
+      "local": "Minnesota",
+      "visitante": "Michigan State",
+      "fecha": "2026-12-03",
+      "hora": "00:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "UNLV vs U Connecticut",
+      "local": "UNLV",
+      "visitante": "U Connecticut",
+      "fecha": "2026-12-03",
+      "hora": "00:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Philadelphia 76ers vs Denver Nuggets",
+      "local": "Philadelphia 76ers",
+      "visitante": "Denver Nuggets",
+      "fecha": "2026-12-03",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass",
+        "DAZN (Ver en directo)",
+        "DAZN Baloncesto (M74 O126)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Detroit Pistons vs Memphis Grizzlies",
+      "local": "Detroit Pistons",
+      "visitante": "Memphis Grizzlies",
+      "fecha": "2026-12-03",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Montréal Canadiens vs Tampa Bay Lightning",
+      "local": "Montréal Canadiens",
+      "visitante": "Tampa Bay Lightning",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Boston Celtics vs Charlotte Hornets",
+      "local": "Boston Celtics",
+      "visitante": "Charlotte Hornets",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "Bahía vs Atlético Mineiro",
+      "local": "Bahía",
+      "visitante": "Atlético Mineiro",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Fanatiz (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "Cruzeiro vs Internacional",
+      "local": "Cruzeiro",
+      "visitante": "Internacional",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)",
+        "M+ Liga de Campeones (M60 O115)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "CR Flamengo vs Chapecoense",
+      "local": "CR Flamengo",
+      "visitante": "Chapecoense",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Flamengo TV YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "Santos vs Botafogo",
+      "local": "Santos",
+      "visitante": "Botafogo",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "M+ Vamos 2 (51)",
+        "M+ #Vamos Bar 2 (308)",
+        "Fanatiz (Ver en directo)",
+        "M+ Liga de Campeones 2 (M61 O117)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "Vasco da Gama vs Vitória",
+      "local": "Vasco da Gama",
+      "visitante": "Vitória",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Fanatiz (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "Palmeiras vs Coritiba",
+      "local": "Palmeiras",
+      "visitante": "Coritiba",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Fanatiz (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "RB Bragantino vs Fluminense",
+      "local": "RB Bragantino",
+      "visitante": "Fluminense",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Fanatiz (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Serie A Brasil",
+      "ronda": null,
+      "evento": "At. Paranaense vs São Paulo",
+      "local": "At. Paranaense",
+      "visitante": "São Paulo",
+      "fecha": "2026-12-03",
+      "hora": "01:30",
+      "canales": [
+        "Fanatiz (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "St. Louis Blues vs Pittsburgh Penguins",
+      "local": "St. Louis Blues",
+      "visitante": "Pittsburgh Penguins",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "CONCACAF Central American Cup",
+      "ronda": null,
+      "evento": "Cartaginés vs Alajuelense",
+      "local": "Cartaginés",
+      "visitante": "Alajuelense",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "CONCACAF YouTube"
+      ]
+    },
+    {
+      "deporte": "Golf",
+      "competicion": "Australian Open",
+      "ronda": null,
+      "evento": "Jornada 1",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "Movistar Golf (M68)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "San Antonio Spurs vs Toronto Raptors",
+      "local": "San Antonio Spurs",
+      "visitante": "Toronto Raptors",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass",
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Milwaukee Bucks vs New York Knicks",
+      "local": "Milwaukee Bucks",
+      "visitante": "New York Knicks",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "New Orleans Pelicans vs Los Angeles Lakers",
+      "local": "New Orleans Pelicans",
+      "visitante": "Los Angeles Lakers",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Atlanta Hawks vs Indiana Pacers",
+      "local": "Atlanta Hawks",
+      "visitante": "Indiana Pacers",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Dallas Mavericks vs Orlando Magic",
+      "local": "Dallas Mavericks",
+      "visitante": "Orlando Magic",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Oklahoma C. Thunder vs Brooklyn Nets",
+      "local": "Oklahoma C. Thunder",
+      "visitante": "Brooklyn Nets",
+      "fecha": "2026-12-03",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Colombiana",
+      "ronda": "Cuadrangulares Semifinales",
+      "evento": "Atlético Nacional vs Santa Fe",
+      "local": "Atlético Nacional",
+      "visitante": "Santa Fe",
+      "fecha": "2026-12-03",
+      "hora": "02:30",
+      "canales": [
+        "RCN Nuestra Tele"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Phoenix Suns vs Sacramento Kings",
+      "local": "Phoenix Suns",
+      "visitante": "Sacramento Kings",
+      "fecha": "2026-12-03",
+      "hora": "03:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Utah Mammoth vs Winnipeg Jets",
+      "local": "Utah Mammoth",
+      "visitante": "Winnipeg Jets",
+      "fecha": "2026-12-03",
+      "hora": "03:30",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "local": "Los Angeles Clippers",
+      "visitante": "Minnesota Timberwolves",
+      "fecha": "2026-12-03",
+      "hora": "04:30",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "09:00",
+      "canales": [
+        "M+ Deportes (63)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Europeo Sub-19 Femenino",
+      "ronda": null,
+      "evento": "Gales vs España",
+      "local": "Gales",
+      "visitante": "España",
+      "fecha": "2026-12-03",
+      "hora": "09:30",
+      "canales": [
+        "SeFutbol YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Adelaide Utd. vs BG Pathum United",
+      "local": "Adelaide Utd.",
+      "visitante": "BG Pathum United",
+      "fecha": "2026-12-03",
+      "hora": "11:00",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Shanghai Shenhua vs Svay Rieng FC",
+      "local": "Shanghai Shenhua",
+      "visitante": "Svay Rieng FC",
+      "fecha": "2026-12-03",
+      "hora": "11:00",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Lion City Sailors FC vs Tai Po FC",
+      "local": "Lion City Sailors FC",
+      "visitante": "Tai Po FC",
+      "fecha": "2026-12-03",
+      "hora": "11:00",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Machida Zelvia vs Tampine Rovers",
+      "local": "Machida Zelvia",
+      "visitante": "Tampine Rovers",
+      "fecha": "2026-12-03",
+      "hora": "11:00",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "11:00",
+      "canales": [
+        "M+ Deportes (63)"
+      ]
+    },
+    {
+      "deporte": "Natación",
+      "competicion": "Campeonato del Mundo",
+      "ronda": null,
+      "evento": "Sesión Vespertina Pekín - Piscina corta",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "12:00",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Golf",
+      "competicion": "Nedbank Golf Challenge",
+      "ronda": null,
+      "evento": "Jornada 1",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "12:30",
+      "canales": [
+        "Movistar Golf (M68)"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "13:00",
+      "canales": [
+        "M+ Deportes (63)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Kitchee vs Kuching City",
+      "local": "Kitchee",
+      "visitante": "Kuching City",
+      "fecha": "2026-12-03",
+      "hora": "13:15",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "AFC Champions League Two",
+      "ronda": "Fase de grupos",
+      "evento": "Phnom Penh Crown FC vs Gangwon FC",
+      "local": "Phnom Penh Crown FC",
+      "visitante": "Gangwon FC",
+      "fecha": "2026-12-03",
+      "hora": "13:15",
+      "canales": [
+        "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "15:00",
+      "canales": [
+        "M+ Deportes (63)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FIFA Mundial Sub-17",
+      "ronda": "1/8 de final",
+      "evento": "España vs República Irlanda",
+      "local": "España",
+      "visitante": "República Irlanda",
+      "fecha": "2026-12-03",
+      "hora": "16:00",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Turquía vs Grecia",
+      "local": "Turquía",
+      "visitante": "Grecia",
+      "fecha": "2026-12-03",
+      "hora": "16:30",
+      "canales": [
+        "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Elitzur Ramla vs U-BT Cluj Napoca",
+      "local": "Elitzur Ramla",
+      "visitante": "U-BT Cluj Napoca",
+      "fecha": "2026-12-03",
+      "hora": "16:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 15",
+      "evento": "Mutilvera vs CD Pamplona",
+      "local": "Mutilvera",
+      "visitante": "CD Pamplona",
+      "fecha": "2026-12-03",
+      "hora": "16:30",
+      "canales": [
+        "TV FootballClub (Acceder)"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "17:00",
+      "canales": [
+        "M+ Deportes (63)",
+        "Esport3 (Cataluña)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Eslovenia vs Islandia",
+      "local": "Eslovenia",
+      "visitante": "Islandia",
+      "fecha": "2026-12-03",
+      "hora": "17:30",
+      "canales": [
+        "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Panathinaikos BC vs Castors Braine",
+      "local": "Panathinaikos BC",
+      "visitante": "Castors Braine",
+      "fecha": "2026-12-03",
+      "hora": "17:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "HBA Helsinki vs AEL Limassol BC",
+      "local": "HBA Helsinki",
+      "visitante": "AEL Limassol BC",
+      "fecha": "2026-12-03",
+      "hora": "17:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Mersin Yenisehir Bld vs Olympiacos Piraeus",
+      "local": "Mersin Yenisehir Bld",
+      "visitante": "Olympiacos Piraeus",
+      "fecha": "2026-12-03",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Zabiny Brno vs Charnay Basket",
+      "local": "Zabiny Brno",
+      "visitante": "Charnay Basket",
+      "fecha": "2026-12-03",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Cinkarna Celje vs Nyon Basket",
+      "local": "Cinkarna Celje",
+      "visitante": "Nyon Basket",
+      "fecha": "2026-12-03",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Golf",
+      "competicion": "Hero World Challenge",
+      "ronda": null,
+      "evento": "Jornada 1",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "18:30",
+      "canales": [
+        "HBO MAX",
+        "Movistar Golf (M68)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "AZS Poznań vs BCF Elfic Fribourg",
+      "local": "AZS Poznań",
+      "visitante": "BCF Elfic Fribourg",
+      "fecha": "2026-12-03",
+      "hora": "18:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Saudi Pro League",
+      "ronda": null,
+      "evento": "Al Hilal vs Al Draih",
+      "local": "Al Hilal",
+      "visitante": "Al Draih",
+      "fecha": "2026-12-03",
+      "hora": "18:30",
+      "canales": [
+        "M+ Vamos 3 (53)",
+        "M+ Liga de Campeones (M60 O115)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Anadolu Efes Istanbul vs Valencia Basket",
+      "local": "Anadolu Efes Istanbul",
+      "visitante": "Valencia Basket",
+      "fecha": "2026-12-03",
+      "hora": "18:30",
+      "canales": [
+        "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Champions League",
+      "ronda": null,
+      "evento": "Füchse Berlin vs Paris Saint-Germain HB",
+      "local": "Füchse Berlin",
+      "visitante": "Paris Saint-Germain HB",
+      "fecha": "2026-12-03",
+      "hora": "18:45",
+      "canales": [
+        "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Fenerbahce Istanbul vs Crvena Zvezda MTS Belgrade",
+      "local": "Fenerbahce Istanbul",
+      "visitante": "Crvena Zvezda MTS Belgrade",
+      "fecha": "2026-12-03",
+      "hora": "18:45",
+      "canales": [
+        "M+ Baloncesto 3 (M194)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Dinamarca vs España",
+      "local": "Dinamarca",
+      "visitante": "España",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "C’Chartres Métropole Basket vs MBK Ruzomberok",
+      "local": "C’Chartres Métropole Basket",
+      "visitante": "MBK Ruzomberok",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Pádel",
+      "competicion": "Tarragona Open",
+      "ronda": null,
+      "evento": "1/8 de final FIP Finals",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "canales": [
+        "M+ Deportes (63)",
+        "Esport3 (Cataluña)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "Real Ávila vs Getafe",
+      "local": "Real Ávila",
+      "visitante": "Getafe",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "canales": [
+        "M+ LALIGA (M54 O110)",
+        "LaLiga TV M2"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "CD Atlético Paso vs Sevilla FC",
+      "local": "CD Atlético Paso",
+      "visitante": "Sevilla FC",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "canales": [
+        "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)",
+        "M+ LALIGA 2 (M57 O112)",
+        "LaLiga TV Bar"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Hapoel Tel Aviv BC vs AX Olimpia Milano",
+      "local": "Hapoel Tel Aviv BC",
+      "visitante": "AX Olimpia Milano",
+      "fecha": "2026-12-03",
+      "hora": "19:45",
+      "canales": [
+        "M+ Baloncesto 5 (M196)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Hungría vs Montenegro",
+      "local": "Hungría",
+      "visitante": "Montenegro",
+      "fecha": "2026-12-03",
+      "hora": "20:00",
+      "canales": [
+        "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "Basket Montpellier vs Gorzów Basketball",
+      "local": "Basket Montpellier",
+      "visitante": "Gorzów Basketball",
+      "fecha": "2026-12-03",
+      "hora": "20:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Eurocup Women",
+      "ronda": "Liga Regular",
+      "evento": "ZKK Brod Na Savi vs Panathlitikos Sykeon",
+      "local": "ZKK Brod Na Savi",
+      "visitante": "Panathlitikos Sykeon",
+      "fecha": "2026-12-03",
+      "hora": "20:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "FC Bayern Basketball vs Paris Basketball",
+      "local": "FC Bayern Basketball",
+      "visitante": "Paris Basketball",
+      "fecha": "2026-12-03",
+      "hora": "20:00",
+      "canales": [
+        "M+ Baloncesto 4 (M195)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Champions League",
+      "ronda": null,
+      "evento": "Sporting CP HB vs Barça BM",
+      "local": "Sporting CP HB",
+      "visitante": "Barça BM",
+      "fecha": "2026-12-03",
+      "hora": "20:45",
+      "canales": [
+        "EHF TV",
+        "Esport3 (Cataluña)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Real Madrid Baloncesto vs Barça Basket",
+      "local": "Real Madrid Baloncesto",
+      "visitante": "Barça Basket",
+      "fecha": "2026-12-03",
+      "hora": "20:45",
+      "canales": [
+        "Movistar Plus+ (M8): VER PARTIDO",
+        "M+ Baloncesto (M66)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Coppa Italia",
+      "ronda": null,
+      "evento": "Juventus vs Sassuolo",
+      "local": "Juventus",
+      "visitante": "Sassuolo",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN 2 (M73)",
+        "DAZN 2 Bar (M149)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "KNVB Beker",
+      "ronda": null,
+      "evento": "Ajax vs Den Bosch",
+      "local": "Ajax",
+      "visitante": "Den Bosch",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "Real Zaragoza vs Burgos CF",
+      "local": "Real Zaragoza",
+      "visitante": "Burgos CF",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ LALIGA 4 (M168 O417)",
+        "LaLiga TV M5"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "Amorebieta vs Osasuna",
+      "local": "Amorebieta",
+      "visitante": "Osasuna",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ LALIGA 2 (M57 O112)",
+        "Teledeporte",
+        "M+ Liga de Campeones 2 (M61 O117)",
+        "RTVE Play",
+        "LaLiga TV M3"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "Real Jaén vs Valencia CF",
+      "local": "Real Jaén",
+      "visitante": "Valencia CF",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ LALIGA (M54 O110)",
+        "LaLiga TV Bar"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "CD Coria vs Málaga",
+      "local": "CD Coria",
+      "visitante": "Málaga",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ LALIGA 3 (M167 O123)",
+        "LaLiga TV M4"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Baskonia vs Maccabi Tel Aviv BC",
+      "local": "Baskonia",
+      "visitante": "Maccabi Tel Aviv BC",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ Baloncesto 2 (M67)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Euroliga",
+      "ronda": "Liga Regular",
+      "evento": "Virtus Bologna vs BC Partizan Beograd",
+      "local": "Virtus Bologna",
+      "visitante": "BC Partizan Beograd",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "M+ Baloncesto 3 (M194)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Premier League",
+      "ronda": null,
+      "evento": "Tottenham vs Fulham",
+      "local": "Tottenham",
+      "visitante": "Fulham",
+      "fecha": "2026-12-03",
+      "hora": "21:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN 1 (M72)",
+        "DAZN 1 Bar (M148)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Torneo Proyección",
+      "ronda": null,
+      "evento": "Independiente Reserva vs Boca Juniors Reserva",
+      "local": "Independiente Reserva",
+      "visitante": "Boca Juniors Reserva",
+      "fecha": "2026-12-03",
+      "hora": "22:30",
+      "canales": [
+        "LPF Play (plan plus)"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Cardenales de Lara vs Caribes de Anzoátegui",
+      "local": "Cardenales de Lara",
+      "visitante": "Caribes de Anzoátegui",
+      "fecha": "2026-12-03",
+      "hora": "23:00",
+      "canales": [
+        "BeisbolPlay"
       ]
     }
   ]
