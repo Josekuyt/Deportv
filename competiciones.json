@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-01T14:23:21"
+    "actualizado": "2026-12-02T13:34:50"
   },
   "config": {
     "puntos_por_tier": {
@@ -2417,6 +2417,11 @@
       "por_revisar": true
     },
     "Tarragona Open": {
+      "deporte": "Pádel",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Miami Open": {
       "deporte": "Pádel",
       "tier": "C",
       "por_revisar": true
