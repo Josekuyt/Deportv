@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-04T12:59:54",
+    "generado": "2026-12-04T22:59:18",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 457
+    "total_eventos": 470
   },
   "eventos": [
     {
@@ -583,6 +583,7 @@
       "hora": "17:00",
       "canales": [
         "TV FootballClub (Acceder)",
+        "FFCV YouTube",
         "La Ocho Mediterráneo"
       ]
     },
@@ -609,7 +610,9 @@
       "fecha": "2026-12-04",
       "hora": "18:00",
       "canales": [
-        "EHF TV"
+        "EHF TV",
+        "Teledeporte",
+        "RTVE Play"
       ]
     },
     {
@@ -694,32 +697,6 @@
     },
     {
       "deporte": "Fútbol",
-      "competicion": "2. Liga",
-      "ronda": null,
-      "evento": "KSV 1919 vs First Vienna 1894",
-      "local": "KSV 1919",
-      "visitante": "First Vienna 1894",
-      "fecha": "2026-12-04",
-      "hora": "18:30",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "2. Liga",
-      "ronda": null,
-      "evento": "Young Violets Austria Wien vs FC Admira Wacker",
-      "local": "Young Violets Austria Wien",
-      "visitante": "FC Admira Wacker",
-      "fecha": "2026-12-04",
-      "hora": "18:30",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
       "competicion": "Saudi Pro League",
       "ronda": null,
       "evento": "Al Nassr vs Al Qadisiya",
@@ -746,7 +723,22 @@
         "Liga U YouTube",
         "DAZN (Ver en directo)",
         "DAZN App Gratis (Ver gratis)",
-        "DAZN Baloncesto (M74 O126)"
+        "DAZN Baloncesto (M74 O126)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "3. Liga",
+      "ronda": null,
+      "evento": "Duisburg vs Waldhof Mannheim",
+      "local": "Duisburg",
+      "visitante": "Waldhof Mannheim",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "canales": [
+        "OneFootball PPV"
       ]
     },
     {
@@ -842,7 +834,8 @@
         "Liga U YouTube",
         "DAZN (Ver en directo)",
         "DAZN App Gratis (Ver gratis)",
-        "DAZN Baloncesto 2 (M75 O127)"
+        "DAZN Baloncesto 2 (M75 O127)",
+        "As.com"
       ]
     },
     {
@@ -1379,7 +1372,8 @@
       "fecha": "2026-12-05",
       "hora": "10:00",
       "canales": [
-        "FutsalRFEF YouTube"
+        "Teledeporte",
+        "RTVE Play"
       ]
     },
     {
@@ -1407,6 +1401,19 @@
       "canales": [
         "DAZN (Ver en directo)",
         "DAZN F1 (M70 O104)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 4",
+      "evento": "CD Derio vs Alavés C",
+      "local": "CD Derio",
+      "visitante": "Alavés C",
+      "fecha": "2026-12-05",
+      "hora": "11:30",
+      "canales": [
+        "Elviphotoss YouTube"
       ]
     },
     {
@@ -1559,7 +1566,8 @@
       "fecha": "2026-12-05",
       "hora": "12:00",
       "canales": [
-        "TV FootballClub (Acceder)"
+        "TV FootballClub (Acceder)",
+        "TV Melilla"
       ]
     },
     {
@@ -1612,6 +1620,20 @@
       "hora": "13:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga Femenina",
+      "ronda": null,
+      "evento": "CH Palau vs CP Manlleu",
+      "local": "CH Palau",
+      "visitante": "CP Manlleu",
+      "fecha": "2026-12-05",
+      "hora": "13:00",
+      "canales": [
+        "RTVE Play",
+        "Esport3 Web"
       ]
     },
     {
@@ -1781,61 +1803,9 @@
       "deporte": "Fútbol",
       "competicion": "3. Liga",
       "ronda": null,
-      "evento": "Fortuna Düsseldorf vs Wehen Wiesbaden",
-      "local": "Fortuna Düsseldorf",
-      "visitante": "Wehen Wiesbaden",
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "3. Liga",
-      "ronda": null,
-      "evento": "Duisburg vs Waldhof Mannheim",
-      "local": "Duisburg",
-      "visitante": "Waldhof Mannheim",
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "3. Liga",
-      "ronda": null,
       "evento": "Fortuna Köln vs Hansa Rostock",
       "local": "Fortuna Köln",
       "visitante": "Hansa Rostock",
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "3. Liga",
-      "ronda": null,
-      "evento": "Alemannia Aachen vs TSV Havelse",
-      "local": "Alemannia Aachen",
-      "visitante": "TSV Havelse",
-      "fecha": "2026-12-05",
-      "hora": "14:00",
-      "canales": [
-        "OneFootball PPV"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "3. Liga",
-      "ronda": null,
-      "evento": "Jahn Regensburg vs Preußen Münster",
-      "local": "Jahn Regensburg",
-      "visitante": "Preußen Münster",
       "fecha": "2026-12-05",
       "hora": "14:00",
       "canales": [
@@ -1914,6 +1884,19 @@
         "DAZN (Ver en directo)",
         "Teledeporte",
         "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "2. Liga",
+      "ronda": null,
+      "evento": "KSV 1919 vs First Vienna 1894",
+      "local": "KSV 1919",
+      "visitante": "First Vienna 1894",
+      "fecha": "2026-12-05",
+      "hora": "14:30",
+      "canales": [
+        "OneFootball PPV"
       ]
     },
     {
@@ -2114,6 +2097,19 @@
       ]
     },
     {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga",
+      "ronda": null,
+      "evento": "Reus Deportiu vs CE Lleida Llista Blava",
+      "local": "Reus Deportiu",
+      "visitante": "CE Lleida Llista Blava",
+      "fecha": "2026-12-05",
+      "hora": "16:00",
+      "canales": [
+        "La Xarxa+"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "National League",
       "ronda": null,
@@ -2261,6 +2257,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 17",
+      "evento": "Andorra CF vs UD Fraga",
+      "local": "Andorra CF",
+      "visitante": "UD Fraga",
+      "fecha": "2026-12-05",
+      "hora": "16:00",
+      "canales": [
+        "Lacronicadeportes.es"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Premier League",
       "ronda": null,
       "evento": "Manchester Utd. vs Coventry City",
@@ -2386,6 +2395,19 @@
       "canales": [
         "Siroko TV",
         "M+ Baloncesto 2 (M67)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "3. Liga",
+      "ronda": null,
+      "evento": "Fortuna Düsseldorf vs Wehen Wiesbaden",
+      "local": "Fortuna Düsseldorf",
+      "visitante": "Wehen Wiesbaden",
+      "fecha": "2026-12-05",
+      "hora": "16:30",
+      "canales": [
+        "OneFootball PPV"
       ]
     },
     {
@@ -2550,6 +2572,19 @@
       ]
     },
     {
+      "deporte": "Voleibol",
+      "competicion": "Superliga Masculina",
+      "ronda": null,
+      "evento": "CV Playas de Benidorm vs CV Melilla",
+      "local": "CV Playas de Benidorm",
+      "visitante": "CV Melilla",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "canales": [
+        "TV Melilla"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Admiral Bundesliga",
       "ronda": null,
@@ -2600,6 +2635,19 @@
       "hora": "17:00",
       "canales": [
         "TV FootballClub (Acceder)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 4",
+      "evento": "Santurtzi vs Real Sociedad C",
+      "local": "Santurtzi",
+      "visitante": "Real Sociedad C",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "canales": [
+        "Elviphotoss YouTube"
       ]
     },
     {
@@ -3105,6 +3153,19 @@
       "deporte": "Hockey Patines",
       "competicion": "OK Liga Femenina",
       "ronda": null,
+      "evento": "CP Vila-Sana vs CP Voltregá",
+      "local": "CP Vila-Sana",
+      "visitante": "CP Voltregá",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "canales": [
+        "La Xarxa+"
+      ]
+    },
+    {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga Femenina",
+      "ronda": null,
       "evento": "Club Patín Fraga vs CH Mataró",
       "local": "Club Patín Fraga",
       "visitante": "CH Mataró",
@@ -3112,6 +3173,19 @@
       "hora": "19:00",
       "canales": [
         "Aragón Play"
+      ]
+    },
+    {
+      "deporte": "Voleibol",
+      "competicion": "Superliga Femenina",
+      "ronda": null,
+      "evento": "Avarca de Menorca vs Emevé Lugo",
+      "local": "Avarca de Menorca",
+      "visitante": "Emevé Lugo",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "canales": [
+        "Esports IB3 YouTube"
       ]
     },
     {
@@ -3648,32 +3722,6 @@
     },
     {
       "deporte": "Fútbol",
-      "competicion": "Liga Colombiana",
-      "ronda": "Cuadrangulares Semifinales",
-      "evento": "Deportivo Cali vs América de Cali",
-      "local": "Deportivo Cali",
-      "visitante": "América de Cali",
-      "fecha": "2026-12-05",
-      "hora": "22:00",
-      "canales": [
-        "RCN Nuestra Tele"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga Colombiana",
-      "ronda": "Cuadrangulares Semifinales",
-      "evento": "Bucaramanga vs Millonarios",
-      "local": "Bucaramanga",
-      "visitante": "Millonarios",
-      "fecha": "2026-12-05",
-      "hora": "22:00",
-      "canales": [
-        "RCN Nuestra Tele"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
       "competicion": "Caribbean Club Championship",
       "ronda": null,
       "evento": "Violette Athletic vs Club Sando",
@@ -3944,6 +3992,32 @@
       "hora": "01:00",
       "canales": [
         "World Team Tennis YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Colombiana",
+      "ronda": "Cuadrangulares Semifinales",
+      "evento": "Deportivo Cali vs América de Cali",
+      "local": "Deportivo Cali",
+      "visitante": "América de Cali",
+      "fecha": "2026-12-06",
+      "hora": "01:00",
+      "canales": [
+        "RCN Nuestra Tele"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Colombiana",
+      "ronda": "Cuadrangulares Semifinales",
+      "evento": "Bucaramanga vs Millonarios",
+      "local": "Bucaramanga",
+      "visitante": "Millonarios",
+      "fecha": "2026-12-06",
+      "hora": "01:00",
+      "canales": [
+        "RCN Nuestra Tele"
       ]
     },
     {
@@ -4243,6 +4317,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "2. Liga",
+      "ronda": null,
+      "evento": "Young Violets Austria Wien vs FC Admira Wacker",
+      "local": "Young Violets Austria Wien",
+      "visitante": "FC Admira Wacker",
+      "fecha": "2026-12-06",
+      "hora": "10:30",
+      "canales": [
+        "OneFootball PPV"
+      ]
+    },
+    {
       "deporte": "Natación",
       "competicion": "Campeonato del Mundo",
       "ronda": null,
@@ -4281,6 +4368,19 @@
       "hora": "11:30",
       "canales": [
         "Web Directo"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
+      "ronda": null,
+      "evento": "Real Sociedad Academy vs Alavés Academy",
+      "local": "Real Sociedad Academy",
+      "visitante": "Alavés Academy",
+      "fecha": "2026-12-06",
+      "hora": "11:30",
+      "canales": [
+        "Real Sociedad TV YouTube"
       ]
     },
     {
@@ -4536,6 +4636,19 @@
     {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
+      "ronda": "Grupo 8",
+      "evento": "Santa Marta vs Atlético Mansillés",
+      "local": "Santa Marta",
+      "visitante": "Atlético Mansillés",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "canales": [
+        "La 7 (Castilla y León)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
       "ronda": "Grupo 13",
       "evento": "Cartagena B vs Alcantarilla FC",
       "local": "Cartagena B",
@@ -4562,6 +4675,19 @@
     {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
+      "ronda": "Grupo 8",
+      "evento": "Palencia CF vs Unionistas B",
+      "local": "Palencia CF",
+      "visitante": "Unionistas B",
+      "fecha": "2026-12-06",
+      "hora": "12:00",
+      "canales": [
+        "Elviphotoss YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
       "ronda": "Grupo 17",
       "evento": "CD Sietamo vs At. Monzón",
       "local": "CD Sietamo",
@@ -4569,7 +4695,8 @@
       "fecha": "2026-12-06",
       "hora": "12:00",
       "canales": [
-        "Aragón Play"
+        "Aragón Play",
+        "Lacronicadeportes.es"
       ]
     },
     {
@@ -4637,7 +4764,7 @@
       "fecha": "2026-12-06",
       "hora": "12:15",
       "canales": [
-        "SPORTPUBLIC TV YouTube"
+        "Real Racing Club YouTube"
       ]
     },
     {
@@ -4742,7 +4869,8 @@
       "fecha": "2026-12-06",
       "hora": "13:00",
       "canales": [
-        "TV FootballClub (Acceder)"
+        "TV FootballClub (Acceder)",
+        "Deportes TVCanaria YouTube"
       ]
     },
     {
@@ -4756,6 +4884,19 @@
       "hora": "13:30",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "3. Liga",
+      "ronda": null,
+      "evento": "Jahn Regensburg vs Preußen Münster",
+      "local": "Jahn Regensburg",
+      "visitante": "Preußen Münster",
+      "fecha": "2026-12-06",
+      "hora": "13:30",
+      "canales": [
+        "OneFootball PPV"
       ]
     },
     {
@@ -4854,6 +4995,7 @@
         "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
         "DAZN (Ver en directo)",
         "Replay",
+        "Replay YouTube (ver en directo)",
         "LaLiga TV M2"
       ]
     },
@@ -5077,6 +5219,19 @@
       ]
     },
     {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga",
+      "ronda": null,
+      "evento": "Barça HP vs CE Noia",
+      "local": "Barça HP",
+      "visitante": "CE Noia",
+      "fecha": "2026-12-06",
+      "hora": "16:00",
+      "canales": [
+        "La Xarxa+"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Primera Federación",
       "ronda": "Grupo 1",
@@ -5126,6 +5281,19 @@
     {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
+      "ronda": "Grupo 17",
+      "evento": "CDJ Tamarite vs CD Robres",
+      "local": "CDJ Tamarite",
+      "visitante": "CD Robres",
+      "fecha": "2026-12-06",
+      "hora": "16:00",
+      "canales": [
+        "Lacronicadeportes.es"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
       "ronda": "Grupo 18",
       "evento": "CD Torrijos vs Villarrobledo",
       "local": "CD Torrijos",
@@ -5147,6 +5315,19 @@
       "hora": "16:00",
       "canales": [
         "Getafe CF YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Nacional Juvenil",
+      "ronda": "Grupo 4 (País Vasco)",
+      "evento": "Real Sociedad Academy vs CD Hernani",
+      "local": "Real Sociedad Academy",
+      "visitante": "CD Hernani",
+      "fecha": "2026-12-06",
+      "hora": "16:00",
+      "canales": [
+        "Real Sociedad TV YouTube"
       ]
     },
     {
@@ -5405,6 +5586,19 @@
       "hora": "18:00",
       "canales": [
         "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga",
+      "ronda": null,
+      "evento": "Igualada HC vs PAS Alcoy",
+      "local": "Igualada HC",
+      "visitante": "PAS Alcoy",
+      "fecha": "2026-12-06",
+      "hora": "18:00",
+      "canales": [
+        "La Xarxa+"
       ]
     },
     {
@@ -5781,6 +5975,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "3. Liga",
+      "ronda": null,
+      "evento": "Alemannia Aachen vs TSV Havelse",
+      "local": "Alemannia Aachen",
+      "visitante": "TSV Havelse",
+      "fecha": "2026-12-06",
+      "hora": "19:30",
+      "canales": [
+        "OneFootball PPV"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Primera Federación",
       "ronda": "Grupo 2",
       "evento": "UD Ibiza vs Nástic Tarragona",
@@ -5798,14 +6005,16 @@
     {
       "deporte": "Fútbol",
       "competicion": "Copa do Brasil",
-      "ronda": null,
+      "ronda": "Final",
       "evento": "Grêmio vs Palmeiras",
       "local": "Grêmio",
       "visitante": "Palmeiras",
       "fecha": "2026-12-06",
       "hora": "20:00",
       "canales": [
-        "OneFootball PPV"
+        "OneFootball PPV",
+        "Replay",
+        "Replay YouTube (ver en directo)"
       ]
     },
     {
@@ -6002,32 +6211,6 @@
       ]
     },
     {
-      "deporte": "Fútbol",
-      "competicion": "Liga Colombiana",
-      "ronda": "Cuadrangulares Semifinales",
-      "evento": "Medellín vs Atlético Nacional",
-      "local": "Medellín",
-      "visitante": "Atlético Nacional",
-      "fecha": "2026-12-06",
-      "hora": "22:00",
-      "canales": [
-        "RCN Nuestra Tele"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Liga Colombiana",
-      "ronda": "Cuadrangulares Semifinales",
-      "evento": "Once Caldas vs Santa Fe",
-      "local": "Once Caldas",
-      "visitante": "Santa Fe",
-      "fecha": "2026-12-06",
-      "hora": "22:00",
-      "canales": [
-        "RCN Nuestra Tele"
-      ]
-    },
-    {
       "deporte": "Béisbol",
       "competicion": "LVBP",
       "ronda": null,
@@ -6197,7 +6380,8 @@
       "canales": [
         "Fanatiz (Ver en directo)",
         "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)"
+        "M+ #Vamos Bar (307)",
+        "M+ Liga de Campeones (M60 O115)"
       ]
     },
     {
