@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-03T17:50:59"
+    "actualizado": "2026-12-04T12:59:54"
   },
   "config": {
     "puntos_por_tier": {
@@ -2433,6 +2433,21 @@
     },
     "Partido de Exhibición": {
       "deporte": "Tenis",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Eurocopa 2028": {
+      "deporte": "Fútbol",
+      "tier": "S",
+      "por_revisar": true
+    },
+    "FIBA Women's Asia Cup": {
+      "deporte": "Baloncesto",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Maratón Valencia": {
+      "deporte": "Atletismo",
       "tier": "C",
       "por_revisar": true
     }
