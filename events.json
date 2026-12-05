@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-05T06:05:59",
+    "generado": "2026-12-05T16:49:12",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 439
+    "total_eventos": 441
   },
   "eventos": [
     {
@@ -947,7 +947,8 @@
       "fecha": "2026-12-05",
       "hora": "15:30",
       "canales": [
-        "DAZN (Ver en directo)"
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
@@ -1120,21 +1121,6 @@
       "hora": "16:00",
       "canales": [
         "Lacronicadeportes.es"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Premier League",
-      "ronda": null,
-      "evento": "Manchester Utd. vs Coventry City",
-      "local": "Manchester Utd.",
-      "visitante": "Coventry City",
-      "fecha": "2026-12-05",
-      "hora": "16:00",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "DAZN 1 (M72)",
-        "DAZN 1 Bar (M148)"
       ]
     },
     {
@@ -1452,6 +1438,19 @@
       ]
     },
     {
+      "deporte": "MMA",
+      "competicion": "UFC",
+      "ronda": "UFC Fight Night",
+      "evento": "A. Hussein vs H. Sosa",
+      "local": "A. Hussein",
+      "visitante": "H. Sosa",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "canales": [
+        "HBO MAX"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Segunda Federación",
       "ronda": "Grupo 2",
@@ -1580,6 +1579,21 @@
       "hora": "17:30",
       "canales": [
         "OneFootball PPV"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Premier League",
+      "ronda": null,
+      "evento": "Manchester Utd. vs Coventry City",
+      "local": "Manchester Utd.",
+      "visitante": "Coventry City",
+      "fecha": "2026-12-05",
+      "hora": "17:35",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN 1 (M72)",
+        "DAZN 1 Bar (M148)"
       ]
     },
     {
@@ -2625,6 +2639,19 @@
       "hora": "22:30",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Futve",
+      "ronda": "Gran Final",
+      "evento": "Deportivo Táchira vs Carabobo",
+      "local": "Deportivo Táchira",
+      "visitante": "Carabobo",
+      "fecha": "2026-12-05",
+      "hora": "23:00",
+      "canales": [
+        "LigaFUTVE App"
       ]
     },
     {
@@ -5613,20 +5640,6 @@
     },
     {
       "deporte": "Fútbol",
-      "competicion": "FIFA Mundial Sub-17",
-      "ronda": "1/4 de Final",
-      "evento": "España vs Argentina",
-      "local": "España",
-      "visitante": "Argentina",
-      "fecha": "2026-12-07",
-      "hora": "13:30",
-      "canales": [
-        "Teledeporte",
-        "RTVE Play"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
       "competicion": "AFC Champions League Elite",
       "ronda": "Fase Liga",
       "evento": "Pakhtakor vs Tractor SC",
@@ -5707,6 +5720,20 @@
       "hora": "17:00",
       "canales": [
         "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FIFA Mundial Sub-17",
+      "ronda": "1/4 de Final",
+      "evento": "España vs Argentina",
+      "local": "España",
+      "visitante": "Argentina",
+      "fecha": "2026-12-07",
+      "hora": "17:00",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
       ]
     },
     {
