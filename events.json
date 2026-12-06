@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-06T05:53:43",
+    "generado": "2026-12-06T16:49:05",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 331
+    "total_eventos": 334
   },
   "eventos": [
     {
@@ -757,7 +757,8 @@
       "hora": "12:00",
       "canales": [
         "DAZN (Ver en directo)",
-        "DAZN Baloncesto 3 (M76 O128)"
+        "DAZN Baloncesto 3 (M76 O128)",
+        "TVG2 (Galicia)"
       ]
     },
     {
@@ -1177,6 +1178,7 @@
         "DAZN (Ver en directo)",
         "Replay",
         "Replay YouTube (ver en directo)",
+        "TVG2 (Galicia)",
         "LaLiga TV M2"
       ]
     },
@@ -1396,6 +1398,7 @@
         "DAZN (Ver en directo)",
         "M+ Vamos 2 (51)",
         "Orange Fútbol 3 (109)",
+        "DAZN App Gratis (Ver gratis)",
         "LaLiga TV M5"
       ]
     },
@@ -4030,6 +4033,19 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "CS Dinamo București BC vs Filou Oostende",
+      "local": "CS Dinamo București BC",
+      "visitante": "Filou Oostende",
+      "fecha": "2026-12-08",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Liga F",
       "ronda": null,
@@ -4098,6 +4114,32 @@
       "hora": "18:45",
       "canales": [
         "M+ Liga de Campeones 3 (M62 O118)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Prievidza vs Benfica CB",
+      "local": "BC Prievidza",
+      "visitante": "Benfica CB",
+      "fecha": "2026-12-08",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Vienna vs BC Parnu Sadam",
+      "local": "BC Vienna",
+      "visitante": "BC Parnu Sadam",
+      "fecha": "2026-12-08",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
