@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-07T06:20:27",
+    "generado": "2026-12-07T21:25:23",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 233
+    "total_eventos": 248
   },
   "eventos": [
     {
@@ -413,7 +413,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Turquía vs España",
       "local": "Turquía",
       "visitante": "España",
@@ -467,7 +467,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Eslovenia vs Montenegro",
       "local": "Eslovenia",
       "visitante": "Montenegro",
@@ -480,7 +480,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Polonia vs Ucrania",
       "local": "Polonia",
       "visitante": "Ucrania",
@@ -524,6 +524,23 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Primera Fase",
+      "evento": "Joventut Badalona B vs Kids&Us Manresa B",
+      "local": "Joventut Badalona B",
+      "visitante": "Kids&Us Manresa B",
+      "fecha": "2026-12-07",
+      "hora": "18:30",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Serie A Italiana",
       "ronda": null,
@@ -539,7 +556,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Grecia vs Dinamarca",
       "local": "Grecia",
       "visitante": "Dinamarca",
@@ -560,23 +577,6 @@
       "hora": "19:00",
       "canales": [
         "Disney+"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "Liga U",
-      "ronda": "Primera Fase",
-      "evento": "Joventut Badalona B vs Kids&Us Manresa B",
-      "local": "Joventut Badalona B",
-      "visitante": "Kids&Us Manresa B",
-      "fecha": "2026-12-07",
-      "hora": "19:00",
-      "canales": [
-        "Liga U YouTube",
-        "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)",
-        "Teledeporte",
-        "RTVE Play"
       ]
     },
     {
@@ -621,7 +621,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Islandia vs Hungría",
       "local": "Islandia",
       "visitante": "Hungría",
@@ -662,7 +662,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Francia vs Islas Feroe",
       "local": "Francia",
       "visitante": "Islas Feroe",
@@ -699,6 +699,7 @@
       "hora": "20:45",
       "canales": [
         "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
         "LaLiga TV M2"
       ]
     },
@@ -852,7 +853,8 @@
       "fecha": "2026-12-08",
       "hora": "02:15",
       "canales": [
-        "DAZN (Ver en directo)"
+        "DAZN (Ver en directo)",
+        "DAZN 2 (M73)"
       ]
     },
     {
@@ -930,7 +932,8 @@
       "fecha": "2026-12-08",
       "hora": "11:30",
       "canales": [
-        "FutsalRFEF YouTube"
+        "FutsalRFEF YouTube",
+        "Aragón Play"
       ]
     },
     {
@@ -1395,7 +1398,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Suiza vs Rumanía",
       "local": "Suiza",
       "visitante": "Rumanía",
@@ -1421,7 +1424,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Austria vs República Checa",
       "local": "Austria",
       "visitante": "República Checa",
@@ -1434,7 +1437,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Eslovaquia vs Alemania",
       "local": "Eslovaquia",
       "visitante": "Alemania",
@@ -1454,6 +1457,8 @@
       "fecha": "2026-12-08",
       "hora": "18:00",
       "canales": [
+        "DAZN (Ver en directo)",
+        "ETB1ON",
         "RTVE Play"
       ]
     },
@@ -1511,6 +1516,7 @@
       "fecha": "2026-12-08",
       "hora": "18:30",
       "canales": [
+        "DAZN (Ver en directo)",
         "RTVE Play",
         "Popular TV Murcia"
       ]
@@ -1539,6 +1545,19 @@
       "hora": "18:45",
       "canales": [
         "M+ Liga de Campeones 3 (M62 O118)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "Rasta Vechta vs Cholet Basket",
+      "local": "Rasta Vechta",
+      "visitante": "Cholet Basket",
+      "fecha": "2026-12-08",
+      "hora": "19:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -1627,7 +1646,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Macedonia Norte vs Noruega",
       "local": "Macedonia Norte",
       "visitante": "Noruega",
@@ -1644,6 +1663,19 @@
       "evento": "Boreham Wood vs Sutton United",
       "local": "Boreham Wood",
       "visitante": "Sutton United",
+      "fecha": "2026-12-08",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "KK Igokea vs ALBA Berlin",
+      "local": "KK Igokea",
+      "visitante": "ALBA Berlin",
       "fecha": "2026-12-08",
       "hora": "20:00",
       "canales": [
@@ -1680,7 +1712,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Croacia vs Holanda",
       "local": "Croacia",
       "visitante": "Holanda",
@@ -1693,7 +1725,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Serbia vs Suecia",
       "local": "Serbia",
       "visitante": "Suecia",
@@ -1822,11 +1854,50 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "National League North",
+      "ronda": null,
+      "evento": "Hereford vs Buxton FC",
+      "local": "Hereford",
+      "visitante": "Buxton FC",
+      "fecha": "2026-12-08",
+      "hora": "20:45",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League North",
+      "ronda": null,
+      "evento": "South Shields vs Scarborough Athletic",
+      "local": "South Shields",
+      "visitante": "Scarborough Athletic",
+      "fecha": "2026-12-08",
+      "hora": "20:45",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "National League South",
       "ronda": null,
       "evento": "Dagenham & Redbridge vs Dorking Wanderers",
       "local": "Dagenham & Redbridge",
       "visitante": "Dorking Wanderers",
+      "fecha": "2026-12-08",
+      "hora": "20:45",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League South",
+      "ronda": null,
+      "evento": "Horsham FC vs Torquay Utd.",
+      "local": "Horsham FC",
+      "visitante": "Torquay Utd.",
       "fecha": "2026-12-08",
       "hora": "20:45",
       "canales": [
@@ -1946,7 +2017,8 @@
       "canales": [
         "Liga U YouTube",
         "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)"
+        "DAZN App Gratis (Ver gratis)",
+        "Aragón Play"
       ]
     },
     {
@@ -1989,6 +2061,45 @@
       "hora": "23:00",
       "canales": [
         "LPF Play (plan plus)"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Bravos de Margarita vs Tiburones de la Guaira",
+      "local": "Bravos de Margarita",
+      "visitante": "Tiburones de la Guaira",
+      "fecha": "2026-12-09",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Caribes de Anzoátegui vs Leones del Caracas",
+      "local": "Caribes de Anzoátegui",
+      "visitante": "Leones del Caracas",
+      "fecha": "2026-12-09",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Navegantes del Magallanes vs Tigres de Aragua",
+      "local": "Navegantes del Magallanes",
+      "visitante": "Tigres de Aragua",
+      "fecha": "2026-12-09",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
       ]
     },
     {
@@ -2247,13 +2358,14 @@
     {
       "deporte": "Tenis",
       "competicion": "Next Gen ATP Finals",
-      "ronda": null,
-      "evento": "Round Robin",
-      "local": null,
-      "visitante": null,
+      "ronda": "Round Robin",
+      "evento": "M. Kouame vs P. Basile",
+      "local": "M. Kouame",
+      "visitante": "P. Basile",
       "fecha": "2026-12-09",
       "hora": "14:00",
       "canales": [
+        "ATP Tennis TV",
         "M+ Deportes 2 (64)"
       ]
     },
@@ -2294,6 +2406,20 @@
       "hora": "14:45",
       "canales": [
         "The AFC Hub YouTube"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "R. Sakamoto vs J. Kumstat",
+      "local": "R. Sakamoto",
+      "visitante": "J. Kumstat",
+      "fecha": "2026-12-09",
+      "hora": "15:30",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
       ]
     },
     {
@@ -2404,7 +2530,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Islas Feroe vs Polonia",
       "local": "Islas Feroe",
       "visitante": "Polonia",
@@ -2412,6 +2538,19 @@
       "hora": "18:00",
       "canales": [
         "EHF TV"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "Trabzonspor MP vs Rytas Vilnius",
+      "local": "Trabzonspor MP",
+      "visitante": "Rytas Vilnius",
+      "fecha": "2026-12-09",
+      "hora": "18:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -2563,6 +2702,19 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "Hapoel Holon vs KK Spartak Subotica BC",
+      "local": "Hapoel Holon",
+      "visitante": "KK Spartak Subotica BC",
+      "fecha": "2026-12-09",
+      "hora": "18:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "FIBA Europe Cup",
       "ronda": "Liga Regular",
       "evento": "Basket Zielona Góra vs Basquet Girona",
@@ -2572,7 +2724,7 @@
       "hora": "18:30",
       "canales": [
         "FIBA YouTube",
-        "Esport3 (Cataluña)"
+        "Esport3 Web"
       ]
     },
     {
@@ -2680,7 +2832,7 @@
       "canales": [
         "Siroko TV",
         "M+ Baloncesto 4 (M195)",
-        "M+ Deportes 4 (191)"
+        "ETB1ON"
       ]
     },
     {
@@ -2747,7 +2899,7 @@
       "canales": [
         "M+ Vamos (11 y 50)",
         "M+ #Vamos Bar (307)",
-        "Esport3 (Cataluña)"
+        "Esport3 Web"
       ]
     },
     {
@@ -2776,7 +2928,22 @@
       "fecha": "2026-12-09",
       "hora": "19:30",
       "canales": [
-        "M+ Vamos 2 (51)"
+        "M+ Vamos 2 (51)",
+        "Aragón Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "F. Cina vs D. Blanch",
+      "local": "F. Cina",
+      "visitante": "D. Blanch",
+      "fecha": "2026-12-09",
+      "hora": "19:30",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
       ]
     },
     {
@@ -2865,6 +3032,32 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "Nanterre 92 vs BC Sabah",
+      "local": "Nanterre 92",
+      "visitante": "BC Sabah",
+      "fecha": "2026-12-09",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketball Champions League",
+      "ronda": "Liga Regular",
+      "evento": "Pallacanestro Varese vs Bamberg Baskets",
+      "local": "Pallacanestro Varese",
+      "visitante": "Bamberg Baskets",
+      "fecha": "2026-12-09",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "FIBA Europe Cup",
       "ronda": "Liga Regular",
       "evento": "KK Split vs TBB Trier",
@@ -2922,7 +3115,7 @@
     {
       "deporte": "Balonmano",
       "competicion": "EHF Europeo Femenino",
-      "ronda": "Fase de Clasificación",
+      "ronda": "Fase de grupos",
       "evento": "Ucrania vs Francia",
       "local": "Ucrania",
       "visitante": "Francia",
@@ -3185,6 +3378,20 @@
         "DAZN (Ver en directo)",
         "IB3 (Baleares)",
         "LaLiga TV M5"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "M. Landaluce vs J. Schwaerzler",
+      "local": "M. Landaluce",
+      "visitante": "J. Schwaerzler",
+      "fecha": "2026-12-09",
+      "hora": "21:00",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
       ]
     }
   ]
