@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-05T06:05:59"
+    "actualizado": "2026-12-07T06:20:27"
   },
   "config": {
     "puntos_por_tier": {
@@ -2454,6 +2454,11 @@
     "FIBA AmeriCup U16": {
       "deporte": "Baloncesto",
       "tier": "C",
+      "por_revisar": true
+    },
+    "Next Gen ATP Finals": {
+      "deporte": "Tenis",
+      "tier": "A",
       "por_revisar": true
     }
   }
