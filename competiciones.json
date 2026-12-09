@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-08T09:53:43"
+    "actualizado": "2026-12-09T01:39:20"
   },
   "config": {
     "puntos_por_tier": {
@@ -2473,6 +2473,11 @@
     },
     "Master Final": {
       "deporte": "Pádel",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Grant Thornton Invitational": {
+      "deporte": "Golf",
       "tier": "C",
       "por_revisar": true
     }
