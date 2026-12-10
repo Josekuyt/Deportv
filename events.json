@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-09T23:05:45",
+    "generado": "2026-12-10T13:04:14",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 307
+    "total_eventos": 313
   },
   "eventos": [
     {
@@ -247,10 +247,10 @@
     {
       "deporte": "Tenis",
       "competicion": "Next Gen ATP Finals",
-      "ronda": null,
-      "evento": "Round Robin",
-      "local": null,
-      "visitante": null,
+      "ronda": "Round Robin",
+      "evento": "R. Sakamoto vs P. Basile",
+      "local": "R. Sakamoto",
+      "visitante": "P. Basile",
       "fecha": "2026-12-10",
       "hora": "14:00",
       "canales": [
@@ -275,6 +275,33 @@
       ]
     },
     {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Hungría vs España",
+      "local": "Hungría",
+      "visitante": "España",
+      "fecha": "2026-12-10",
+      "hora": "15:00",
+      "canales": [
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "M. Kouame vs J. Kumstat",
+      "local": "M. Kouame",
+      "visitante": "J. Kumstat",
+      "fecha": "2026-12-10",
+      "hora": "15:30",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "FIFA Mundial Sub-17",
       "ronda": "Semifinales",
@@ -284,6 +311,7 @@
       "fecha": "2026-12-10",
       "hora": "16:00",
       "canales": [
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -649,6 +677,20 @@
       ]
     },
     {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "F. Cina vs J. Schwaerzler",
+      "local": "F. Cina",
+      "visitante": "J. Schwaerzler",
+      "fecha": "2026-12-10",
+      "hora": "19:30",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
+      ]
+    },
+    {
       "deporte": "Boxeo",
       "competicion": "Título Commonwealth",
       "ronda": "Peso Pesado",
@@ -869,6 +911,20 @@
       ]
     },
     {
+      "deporte": "Tenis",
+      "competicion": "Next Gen ATP Finals",
+      "ronda": "Round Robin",
+      "evento": "M. Landaluce vs D. Blanch",
+      "local": "M. Landaluce",
+      "visitante": "D. Blanch",
+      "fecha": "2026-12-10",
+      "hora": "21:00",
+      "canales": [
+        "ATP Tennis TV",
+        "M+ Deportes 2 (64)"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Conference League",
       "ronda": "Fase Liga",
@@ -992,7 +1048,21 @@
       "canales": [
         "DAZN (Ver en directo)",
         "M+ Vamos 2 (51)",
-        "DAZN Baloncesto 2 (M75 O127)"
+        "DAZN Baloncesto 2 (M75 O127)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Fútbol Sala",
+      "competicion": "Primera División Futsal AFA",
+      "ronda": "Final Four Pre Libertadores",
+      "evento": "Banco Nación de Rosario vs Barracas Central FS",
+      "local": "Banco Nación de Rosario",
+      "visitante": "Barracas Central FS",
+      "fecha": "2026-12-10",
+      "hora": "23:00",
+      "canales": [
+        "LPF Play (plan plus)"
       ]
     },
     {
@@ -1064,9 +1134,9 @@
       "deporte": "Baloncesto",
       "competicion": "NCAA",
       "ronda": null,
-      "evento": "Iowa State vs Iowa",
-      "local": "Iowa State",
-      "visitante": "Iowa",
+      "evento": "Iowa vs Iowa State",
+      "local": "Iowa",
+      "visitante": "Iowa State",
       "fecha": "2026-12-11",
       "hora": "01:00",
       "canales": [
@@ -1175,6 +1245,19 @@
       "hora": "01:00",
       "canales": [
         "Disney+"
+      ]
+    },
+    {
+      "deporte": "Fútbol Sala",
+      "competicion": "Primera División Futsal AFA",
+      "ronda": "Final Four Pre Libertadores",
+      "evento": "Opción Joven de Río Gallegos vs CSD Pinocho",
+      "local": "Opción Joven de Río Gallegos",
+      "visitante": "CSD Pinocho",
+      "fecha": "2026-12-11",
+      "hora": "01:00",
+      "canales": [
+        "LPF Play (plan plus)"
       ]
     },
     {
@@ -1622,6 +1705,7 @@
       "fecha": "2026-12-11",
       "hora": "17:30",
       "canales": [
+        "Movistar Plus+ (M8): VER PARTIDO",
         "Teledeporte",
         "RTVE Play"
       ]
@@ -1919,7 +2003,8 @@
       "hora": "20:45",
       "canales": [
         "Movistar Plus+ (M8): VER PARTIDO",
-        "M+ Baloncesto (M66)"
+        "M+ Baloncesto (M66)",
+        "M+ #Vamos Bar (307)"
       ]
     },
     {
@@ -2167,9 +2252,9 @@
       "deporte": "Baloncesto",
       "competicion": "NBA Cup",
       "ronda": "Final",
-      "evento": "San Antonio Spurs vs Boston Celtics",
-      "local": "San Antonio Spurs",
-      "visitante": "Boston Celtics",
+      "evento": "Boston Celtics vs San Antonio Spurs",
+      "local": "Boston Celtics",
+      "visitante": "San Antonio Spurs",
       "fecha": "2026-12-12",
       "hora": "02:00",
       "canales": [
@@ -2529,6 +2614,7 @@
         "M+ LALIGA HDR (M440 O111)",
         "DAZN (Ver en directo)",
         "DAZN App Gratis (Ver gratis)",
+        "M+ LALIGA 3 (M167 O123)",
         "LaLiga TV Bar"
       ]
     },
@@ -2901,6 +2987,8 @@
       "canales": [
         "M+ LALIGA (M54 O110)",
         "M+ LALIGA HDR (M440 O111)",
+        "M+ LALIGA 2 (M57 O112)",
+        "M+ LALIGA 3 (M167 O123)",
         "LaLiga TV Bar"
       ]
     },
@@ -3459,6 +3547,7 @@
       "canales": [
         "M+ LALIGA (M54 O110)",
         "M+ LALIGA HDR (M440 O111)",
+        "M+ LALIGA 3 (M167 O123)",
         "LaLiga TV Bar"
       ]
     },
