@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-11T07:55:20"
+    "actualizado": "2026-12-12T01:11:02"
   },
   "config": {
     "puntos_por_tier": {
@@ -2488,6 +2488,31 @@
     },
     "Maratón Elche - Alicante": {
       "deporte": "Atletismo",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Basketbol Süper Ligi": {
+      "deporte": "Baloncesto",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Campeonato de España": {
+      "deporte": "Tenis",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Campeonato de Europa Cross": {
+      "deporte": "Atletismo",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "FIH Pro League": {
+      "deporte": "Hockey Hierba",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Golden Boy": {
+      "deporte": "Fútbol",
       "tier": "C",
       "por_revisar": true
     }
