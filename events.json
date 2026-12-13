@@ -1,11 +1,24 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-12T23:41:39",
+    "generado": "2026-12-13T11:45:24",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 302
+    "total_eventos": 303
   },
   "eventos": [
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Bravos de Margarita vs Caribes de Anzoátegui",
+      "local": "Bravos de Margarita",
+      "visitante": "Caribes de Anzoátegui",
+      "fecha": "2026-12-13",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
     {
       "deporte": "Baloncesto",
       "competicion": "FIBA U16 Women's AmeriCup",
@@ -415,10 +428,10 @@
     {
       "deporte": "Tenis",
       "competicion": "Campeonato de España",
-      "ronda": null,
-      "evento": "Final Femenina",
-      "local": null,
-      "visitante": null,
+      "ronda": "Final Femenina",
+      "evento": "M. Garcia vs J. Giaccio",
+      "local": "M. Garcia",
+      "visitante": "J. Giaccio",
       "fecha": "2026-12-13",
       "hora": "11:00",
       "canales": [
@@ -529,6 +542,7 @@
       "hora": "12:00",
       "canales": [
         "Siroko TV",
+        "M+ Baloncesto (M66)",
         "IB3 (Baleares)"
       ]
     },
@@ -556,7 +570,8 @@
       "fecha": "2026-12-13",
       "hora": "12:00",
       "canales": [
-        "Siroko TV"
+        "Siroko TV",
+        "M+ Baloncesto 4 (M195)"
       ]
     },
     {
@@ -843,7 +858,9 @@
         "DAZN (Ver en directo)",
         "DAZN Baloncesto (M74 O126)",
         "TV3 (Cataluña)",
-        "TVG (Galicia)"
+        "TVG (Galicia)",
+        "Esport3 (Cataluña)",
+        "TVG2 (Galicia)"
       ]
     },
     {
@@ -1049,7 +1066,8 @@
       "hora": "12:30",
       "canales": [
         "Siroko TV",
-        "Aragón Play"
+        "Aragón Play",
+        "M+ Baloncesto 2 (M67)"
       ]
     },
     {
@@ -1062,16 +1080,17 @@
       "fecha": "2026-12-13",
       "hora": "12:30",
       "canales": [
-        "Siroko TV"
+        "Siroko TV",
+        "M+ Baloncesto 3 (M194)"
       ]
     },
     {
       "deporte": "Tenis",
       "competicion": "Campeonato de España",
-      "ronda": null,
-      "evento": "Final Masculina",
-      "local": null,
-      "visitante": null,
+      "ronda": "Final Masculina",
+      "evento": "P. Carreño vs P. Martínez",
+      "local": "P. Carreño",
+      "visitante": "P. Martínez",
       "fecha": "2026-12-13",
       "hora": "12:30",
       "canales": [
@@ -1283,10 +1302,10 @@
     {
       "deporte": "Tenis",
       "competicion": "Ultimate Tennis Showdown",
-      "ronda": null,
-      "evento": "Semifinales",
-      "local": null,
-      "visitante": null,
+      "ronda": "Semifinales",
+      "evento": "F. Auger-Aliassime vs U. Humbert",
+      "local": "F. Auger-Aliassime",
+      "visitante": "U. Humbert",
       "fecha": "2026-12-13",
       "hora": "13:30",
       "canales": [
@@ -1381,10 +1400,10 @@
     {
       "deporte": "Tenis",
       "competicion": "Ultimate Tennis Showdown",
-      "ronda": null,
-      "evento": "Semifinales",
-      "local": null,
-      "visitante": null,
+      "ronda": "Semifinales",
+      "evento": "B. Nakashima vs H. Rune",
+      "local": "B. Nakashima",
+      "visitante": "H. Rune",
       "fecha": "2026-12-13",
       "hora": "14:30",
       "canales": [
@@ -2191,6 +2210,7 @@
       "hora": "18:00",
       "canales": [
         "Siroko TV",
+        "M+ Baloncesto 3 (M194)",
         "Teledeporte",
         "RTVE Play"
       ]
@@ -2223,19 +2243,6 @@
       "hora": "18:00",
       "canales": [
         "TV FootballClub (Acceder)"
-      ]
-    },
-    {
-      "deporte": "Béisbol",
-      "competicion": "LVBP",
-      "ronda": null,
-      "evento": "Tiburones de la Guaira vs Leones del Caracas",
-      "local": "Tiburones de la Guaira",
-      "visitante": "Leones del Caracas",
-      "fecha": "2026-12-13",
-      "hora": "18:00",
-      "canales": [
-        "BeisbolPlay"
       ]
     },
     {
@@ -2657,7 +2664,8 @@
       "fecha": "2026-12-13",
       "hora": "20:00",
       "canales": [
-        "Siroko TV"
+        "Siroko TV",
+        "M+ Baloncesto (M66)"
       ]
     },
     {
@@ -2671,6 +2679,19 @@
       "hora": "20:00",
       "canales": [
         "Zapping Internacional"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Tiburones de la Guaira vs Leones del Caracas",
+      "local": "Tiburones de la Guaira",
+      "visitante": "Leones del Caracas",
+      "fecha": "2026-12-13",
+      "hora": "20:00",
+      "canales": [
+        "BeisbolPlay"
       ]
     },
     {
@@ -3798,6 +3819,7 @@
       "canales": [
         "OneFootball",
         "M+ Vamos 2 (51)",
+        "M+ #Vamos Bar 2 (308)",
         "M+ Liga de Campeones (M60 O115)"
       ]
     },
@@ -4080,7 +4102,8 @@
       "fecha": "2026-12-15",
       "hora": "21:00",
       "canales": [
-        "Movistar+"
+        "Movistar+",
+        "LaLiga TV M3"
       ]
     },
     {
