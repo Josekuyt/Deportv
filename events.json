@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-16T03:29:13",
+    "generado": "2026-12-16T18:39:16",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 188
+    "total_eventos": 201
   },
   "eventos": [
     {
@@ -599,6 +599,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Copa Cataluña",
+      "ronda": "1/8 de final",
+      "evento": "Badalona vs Espanyol B",
+      "local": "Badalona",
+      "visitante": "Espanyol B",
+      "fecha": "2026-12-16",
+      "hora": "18:30",
+      "canales": [
+        "FCF TV"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "FIBA Europe Cup",
       "ronda": "Liga Regular",
@@ -716,6 +729,20 @@
       "canales": [
         "M+ Liga de Campeones (M60 O115)",
         "LaLiga TV Bar"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
+      "ronda": "Grupo 4",
+      "evento": "Real Betis Academy vs Atlético Zabal Academy",
+      "local": "Real Betis Academy",
+      "visitante": "Atlético Zabal Academy",
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "canales": [
+        "Real Betis Balompié YouTube",
+        "Real Betis TV"
       ]
     },
     {
@@ -908,6 +935,19 @@
         "DAZN (Ver en directo)",
         "DAZN 2 (M73)",
         "DAZN 2 Bar (M149)"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "Copa del Rey",
+      "ronda": "2ª Ronda",
+      "evento": "Club Cisne BM vs Viveros Herol BM Nava",
+      "local": "Club Cisne BM",
+      "visitante": "Viveros Herol BM Nava",
+      "fecha": "2026-12-16",
+      "hora": "20:15",
+      "canales": [
+        "Club Cisne Balonmano YouTube"
       ]
     },
     {
@@ -1274,6 +1314,19 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Saint Peters vs Rutgers",
+      "local": "Saint Peters",
+      "visitante": "Rutgers",
+      "fecha": "2026-12-17",
+      "hora": "00:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "NBA",
       "ronda": "Liga Regular",
       "evento": "Indiana Pacers vs Golden State Warriors",
@@ -1445,6 +1498,19 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Texas Southern vs Minnesota",
+      "local": "Texas Southern",
+      "visitante": "Minnesota",
+      "fecha": "2026-12-17",
+      "hora": "02:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "NBA",
       "ronda": "Liga Regular",
       "evento": "Houston Rockets vs Milwaukee Bucks",
@@ -1511,6 +1577,19 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Southern Jaguars vs Oregon",
+      "local": "Southern Jaguars",
+      "visitante": "Oregon",
+      "fecha": "2026-12-17",
+      "hora": "04:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Copa Libertadores",
       "ronda": null,
@@ -1561,6 +1640,7 @@
       "fecha": "2026-12-17",
       "hora": "18:00",
       "canales": [
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -1641,6 +1721,7 @@
       "fecha": "2026-12-17",
       "hora": "20:30",
       "canales": [
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -1982,6 +2063,19 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Mount St. Mary's vs Nebraska",
+      "local": "Mount St. Mary's",
+      "visitante": "Nebraska",
+      "fecha": "2026-12-18",
+      "hora": "01:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
       "deporte": "Ishockey",
       "competicion": "NHL",
       "ronda": "Liga Regular",
@@ -2070,7 +2164,8 @@
       "hora": "01:00",
       "canales": [
         "NBA League Pass",
-        "DAZN (Ver en directo)"
+        "DAZN (Ver en directo)",
+        "DAZN Baloncesto (M74 O126)"
       ]
     },
     {
@@ -2109,7 +2204,8 @@
       "fecha": "2026-12-18",
       "hora": "02:15",
       "canales": [
-        "DAZN (Ver en directo)"
+        "DAZN (Ver en directo)",
+        "DAZN 2 (M73)"
       ]
     },
     {
@@ -2135,7 +2231,19 @@
       "fecha": "2026-12-18",
       "hora": "03:00",
       "canales": [
-        "NBA League Pass",
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Bethune-Cookman vs Iowa",
+      "local": "Bethune-Cookman",
+      "visitante": "Iowa",
+      "fecha": "2026-12-18",
+      "hora": "04:00",
+      "canales": [
         "DAZN (Ver en directo)"
       ]
     },
@@ -2150,6 +2258,20 @@
       "hora": "09:40",
       "canales": [
         "A-Leagues YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Champions League Femenina",
+      "ronda": null,
+      "evento": "Sorteo Play-off",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-18",
+      "hora": "13:00",
+      "canales": [
+        "UEFA TV",
+        "Disney+"
       ]
     },
     {
@@ -2183,6 +2305,7 @@
         "DAZN (Ver en directo)",
         "DAZN App Gratis (Ver gratis)",
         "Aragón Play",
+        "DAZN Baloncesto (M74 O126)",
         "Teledeporte",
         "RTVE Play"
       ]
@@ -2198,6 +2321,19 @@
       "hora": "17:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 10",
+      "evento": "AD Ceuta B vs Xerez DFC",
+      "local": "AD Ceuta B",
+      "visitante": "Xerez DFC",
+      "fecha": "2026-12-18",
+      "hora": "17:00",
+      "canales": [
+        "Web Directo"
       ]
     },
     {
@@ -2283,6 +2419,22 @@
       ]
     },
     {
+      "deporte": "Balonmano",
+      "competicion": "Liga ASOBAL",
+      "ronda": null,
+      "evento": "BM Granollers vs BM Torrelavega",
+      "local": "BM Granollers",
+      "visitante": "BM Torrelavega",
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "canales": [
+        "ASOBAL TV",
+        "HBO MAX",
+        "DAZN (Ver en directo)",
+        "Eurosport 2"
+      ]
+    },
+    {
       "deporte": "Fútbol Sala",
       "competicion": "Liga Prime",
       "ronda": "Torneo Apertura",
@@ -2350,7 +2502,8 @@
       "canales": [
         "Liga U YouTube",
         "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)"
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN Baloncesto 2 (M75 O127)"
       ]
     },
     {
@@ -2377,6 +2530,19 @@
       "hora": "20:00",
       "canales": [
         "Canal por confirmar"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 10",
+      "evento": "Conil CF vs Atlético Onubense",
+      "local": "Conil CF",
+      "visitante": "Atlético Onubense",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "canales": [
+        "TV FootballClub (Acceder)"
       ]
     },
     {
@@ -2513,7 +2679,9 @@
       "hora": "20:45",
       "canales": [
         "DAZN (Ver en directo)",
+        "M+ Vamos (11 y 50)",
         "M+ #Vamos Bar (307)",
+        "Orange Fútbol 3 (109)",
         "LaLiga TV M4"
       ]
     },
@@ -2543,6 +2711,19 @@
         "TV FootballClub (Acceder)",
         "FANPLAY TV",
         "Primera Federación (M53 O125)",
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Missouri vs Indiana Hoosiers",
+      "local": "Missouri",
+      "visitante": "Indiana Hoosiers",
+      "fecha": "2026-12-18",
+      "hora": "23:30",
+      "canales": [
         "DAZN (Ver en directo)"
       ]
     }
