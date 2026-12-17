@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-17T04:42:50",
+    "generado": "2026-12-17T14:52:05",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 275
+    "total_eventos": 285
   },
   "eventos": [
     {
@@ -1012,6 +1012,19 @@
       ]
     },
     {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": null,
+      "evento": "Dinamarca vs Holanda",
+      "local": "Dinamarca",
+      "visitante": "Holanda",
+      "fecha": "2026-12-18",
+      "hora": "15:00",
+      "canales": [
+        "EHF TV"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "Liga U",
       "ronda": "Primera Fase",
@@ -1057,6 +1070,20 @@
       ]
     },
     {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": "Semifinales",
+      "evento": "Hungría vs Alemania",
+      "local": "Hungría",
+      "visitante": "Alemania",
+      "fecha": "2026-12-18",
+      "hora": "17:45",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
       "deporte": "Golf",
       "competicion": "PNC Championship",
       "ronda": null,
@@ -1067,6 +1094,20 @@
       "hora": "18:00",
       "canales": [
         "Movistar Golf (M68)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Bundesliga Femenina",
+      "ronda": null,
+      "evento": "Eintracht Frankfurt Femenino vs Freiburg Femenino",
+      "local": "Eintracht Frankfurt Femenino",
+      "visitante": "Freiburg Femenino",
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
@@ -1276,6 +1317,20 @@
       "hora": "20:30",
       "canales": [
         "OneFootball PPV"
+      ]
+    },
+    {
+      "deporte": "Balonmano",
+      "competicion": "EHF Europeo Femenino",
+      "ronda": "Semifinales",
+      "evento": "Noruega vs Francia",
+      "local": "Noruega",
+      "visitante": "Francia",
+      "fecha": "2026-12-18",
+      "hora": "20:30",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
       ]
     },
     {
@@ -1867,6 +1922,20 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Bundesliga Femenina",
+      "ronda": null,
+      "evento": "FC Köln Femenino vs Stuttgart Frauen",
+      "local": "FC Köln Femenino",
+      "visitante": "Stuttgart Frauen",
+      "fecha": "2026-12-19",
+      "hora": "12:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
       "deporte": "Fútbol Sala",
       "competicion": "Primera Federación Femenina",
       "ronda": null,
@@ -1958,6 +2027,19 @@
       "hora": "13:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga Femenina",
+      "ronda": null,
+      "evento": "Club Patín Fraga vs Gijón HC",
+      "local": "Club Patín Fraga",
+      "visitante": "Gijón HC",
+      "fecha": "2026-12-19",
+      "hora": "13:00",
+      "canales": [
+        "RTVE Play"
       ]
     },
     {
@@ -2354,6 +2436,20 @@
     {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
+      "ronda": "Grupo 10",
+      "evento": "Cádiz Mirandilla vs Chiclana CF",
+      "local": "Cádiz Mirandilla",
+      "visitante": "Chiclana CF",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "canales": [
+        "TV FootballClub (Acceder)",
+        "Plaiz"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
       "ronda": "Grupo 8",
       "evento": "Salamanca UDS B vs Atlético Mansillés",
       "local": "Salamanca UDS B",
@@ -2479,6 +2575,20 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Liga Femenina Endesa",
+      "ronda": "Liga Regular",
+      "evento": "Ensino Lugo vs Movistar Estudiantes",
+      "local": "Ensino Lugo",
+      "visitante": "Movistar Estudiantes",
+      "fecha": "2026-12-19",
+      "hora": "16:30",
+      "canales": [
+        "Siroko TV",
+        "M+ Baloncesto 2 (M67)"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "3. Liga",
       "ronda": null,
@@ -2591,6 +2701,19 @@
       ]
     },
     {
+      "deporte": "Voleibol",
+      "competicion": "Superliga Femenina",
+      "ronda": null,
+      "evento": "Emevé Lugo vs CV Sayre",
+      "local": "Emevé Lugo",
+      "visitante": "CV Sayre",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "RTVE Play"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "D1 Féminine",
       "ronda": null,
@@ -2653,6 +2776,33 @@
       "hora": "17:00",
       "canales": [
         "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Saudi Super Cup",
+      "ronda": "Semifinales",
+      "evento": "Al Qadisiya vs Al Ahli",
+      "local": "Al Qadisiya",
+      "visitante": "Al Ahli",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "M+ Liga de Campeones 2 (M61 O117)"
+      ]
+    },
+    {
+      "deporte": "MMA",
+      "competicion": "Velada",
+      "ronda": null,
+      "evento": "Professional Fighters League Lyon (Francia)",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "M+ Vamos 3 (53)",
+        "M+ Deportes 3 (65)"
       ]
     },
     {
@@ -2777,22 +2927,6 @@
     },
     {
       "deporte": "Baloncesto",
-      "competicion": "Liga Femenina Endesa",
-      "ronda": "Liga Regular",
-      "evento": "Casademont Zaragoza vs BAXI Ferrol",
-      "local": "Casademont Zaragoza",
-      "visitante": "BAXI Ferrol",
-      "fecha": "2026-12-19",
-      "hora": "18:00",
-      "canales": [
-        "Siroko TV",
-        "M+ Baloncesto 2 (M67)",
-        "Teledeporte",
-        "RTVE Play"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
       "competicion": "NCAA",
       "ronda": null,
       "evento": "Ohio State vs Kansas Jayhawks",
@@ -2854,19 +2988,6 @@
       "hora": "18:00",
       "canales": [
         "BeisbolPlay"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Saudi Super Cup",
-      "ronda": null,
-      "evento": "Al Qadisiya vs Al Ahli",
-      "local": "Al Qadisiya",
-      "visitante": "Al Ahli",
-      "fecha": "2026-12-19",
-      "hora": "18:00",
-      "canales": [
-        "M+ Liga de Campeones 2 (M61 O117)"
       ]
     },
     {
@@ -2995,6 +3116,20 @@
       "deporte": "Baloncesto",
       "competicion": "Liga Femenina Endesa",
       "ronda": "Liga Regular",
+      "evento": "Spar Girona vs Baloncesto Leganés",
+      "local": "Spar Girona",
+      "visitante": "Baloncesto Leganés",
+      "fecha": "2026-12-19",
+      "hora": "18:30",
+      "canales": [
+        "Siroko TV",
+        "M+ Baloncesto (M66)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga Femenina Endesa",
+      "ronda": "Liga Regular",
       "evento": "CB Jairis vs Kutxabank Araski",
       "local": "CB Jairis",
       "visitante": "Kutxabank Araski",
@@ -3002,7 +3137,7 @@
       "hora": "18:30",
       "canales": [
         "Siroko TV",
-        "M+ Baloncesto 5 (M196)"
+        "M+ Baloncesto 4 (M195)"
       ]
     },
     {
@@ -3054,9 +3189,8 @@
       "fecha": "2026-12-19",
       "hora": "18:30",
       "canales": [
-        "M+ LALIGA (M54 O110)",
-        "M+ LALIGA HDR (M440 O111)",
         "M+ LALIGA 2 (M57 O112)",
+        "M+ LALIGA HDR 2 (M441 O122)",
         "LaLiga TV Bar"
       ]
     },
@@ -3117,6 +3251,7 @@
         "Movistar Plus+ (M8): VER PARTIDO",
         "DAZN 1 (M72)",
         "DAZN 1 Bar (M148)",
+        "M+ #Vamos Bar 2 (308)",
         "M+ Liga de Campeones (M60 O115)"
       ]
     },
@@ -3246,7 +3381,7 @@
       "hora": "19:00",
       "canales": [
         "Siroko TV",
-        "M+ Baloncesto 4 (M195)"
+        "M+ Baloncesto 3 (M194)"
       ]
     },
     {
@@ -3259,7 +3394,7 @@
       "fecha": "2026-12-19",
       "hora": "19:00",
       "canales": [
-        "M+ Baloncesto (M66)"
+        "M+ Vamos 2 (51)"
       ]
     },
     {
@@ -3273,7 +3408,7 @@
       "hora": "19:00",
       "canales": [
         "Siroko TV",
-        "M+ Baloncesto 3 (M194)"
+        "M+ Baloncesto 2 (M67)"
       ]
     },
     {
@@ -3366,20 +3501,6 @@
       "hora": "19:00",
       "canales": [
         "TV FootballClub (Acceder)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "Liga Femenina Endesa",
-      "ronda": "Liga Regular",
-      "evento": "Ensino Lugo vs Movistar Estudiantes",
-      "local": "Ensino Lugo",
-      "visitante": "Movistar Estudiantes",
-      "fecha": "2026-12-19",
-      "hora": "19:15",
-      "canales": [
-        "Siroko TV",
-        "M+ Baloncesto (M66)"
       ]
     },
     {
@@ -3557,6 +3678,22 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Liga Femenina Endesa",
+      "ronda": "Liga Regular",
+      "evento": "Casademont Zaragoza vs BAXI Ferrol",
+      "local": "Casademont Zaragoza",
+      "visitante": "BAXI Ferrol",
+      "fecha": "2026-12-19",
+      "hora": "21:00",
+      "canales": [
+        "Siroko TV",
+        "M+ Baloncesto (M66)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "La Liga EA Sports",
       "ronda": null,
@@ -3586,6 +3723,7 @@
         "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
         "DAZN (Ver en directo)",
         "Orange Fútbol 2 (108)",
+        "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO",
         "LaLiga TV M2",
         "LaLiga TV M5"
       ]
