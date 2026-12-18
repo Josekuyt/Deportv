@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-18T14:41:04",
+    "generado": "2026-12-18T20:18:47",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 405
+    "total_eventos": 418
   },
   "eventos": [
     {
@@ -611,7 +611,8 @@
       "canales": [
         "Liga U YouTube",
         "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)"
+        "DAZN App Gratis (Ver gratis)",
+        "As.com"
       ]
     },
     {
@@ -1172,6 +1173,45 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Preferente Juvenil",
+      "ronda": "Grupo 1 (Cataluña)",
+      "evento": "FC Barcelona Academy vs Sant Gabriel",
+      "local": "FC Barcelona Academy",
+      "visitante": "Sant Gabriel",
+      "fecha": "2026-12-19",
+      "hora": "10:30",
+      "canales": [
+        "FC Barcelona PPV YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Primera Federación Femenina",
+      "ronda": null,
+      "evento": "Real Sociedad B Femenino vs Alhama CF",
+      "local": "Real Sociedad B Femenino",
+      "visitante": "Alhama CF",
+      "fecha": "2026-12-19",
+      "hora": "10:30",
+      "canales": [
+        "Real Sociedad TV YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Superliga Infantil",
+      "ronda": "Grupo Único (Madrid)",
+      "evento": "Rayo Vallecano Academy vs Real Madrid Academy",
+      "local": "Rayo Vallecano Academy",
+      "visitante": "Real Madrid Academy",
+      "fecha": "2026-12-19",
+      "hora": "11:00",
+      "canales": [
+        "Real Madrid TV"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "Basketbol Süper Ligi",
       "ronda": "Liga Regular",
@@ -1254,6 +1294,19 @@
         "DAZN App Gratis (Ver gratis)",
         "DAZN Baloncesto 3 (M76 O128)",
         "Marca YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Infantil",
+      "ronda": "Grupo 1 (Cataluña)",
+      "evento": "FC Barcelona Academy vs Atletic Sant Just Academy",
+      "local": "FC Barcelona Academy",
+      "visitante": "Atletic Sant Just Academy",
+      "fecha": "2026-12-19",
+      "hora": "12:30",
+      "canales": [
+        "FC Barcelona PPV YouTube"
       ]
     },
     {
@@ -1354,6 +1407,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "Segunda Federación",
+      "ronda": "Grupo 4",
+      "evento": "UD Tamaraceite vs Las Palmas At.",
+      "local": "UD Tamaraceite",
+      "visitante": "Las Palmas At.",
+      "fecha": "2026-12-19",
+      "hora": "13:00",
+      "canales": [
+        "Deportes TVCanaria YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "National League",
       "ronda": null,
       "evento": "Sutton United vs Kidderminster",
@@ -1446,6 +1512,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Aston Villa Femenino vs London City Lionesses",
+      "local": "Aston Villa Femenino",
+      "visitante": "London City Lionesses",
+      "fecha": "2026-12-19",
+      "hora": "13:45",
+      "canales": [
+        "ElevenTV YouTube"
+      ]
+    },
+    {
       "deporte": "Ciclismo",
       "competicion": "Copa del Mundo Ciclocross",
       "ronda": null,
@@ -1456,6 +1535,7 @@
       "hora": "13:50",
       "canales": [
         "HBO MAX",
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -1579,6 +1659,7 @@
       "hora": "15:00",
       "canales": [
         "HBO MAX",
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -2180,6 +2261,19 @@
       "hora": "17:00",
       "canales": [
         "Aragón Play"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Nacional Juvenil",
+      "ronda": "Grupo 4 (País Vasco)",
+      "evento": "Real Sociedad Academy vs SD Leioa Academy",
+      "local": "Real Sociedad Academy",
+      "visitante": "SD Leioa Academy",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "Real Sociedad TV YouTube"
       ]
     },
     {
@@ -2823,6 +2917,21 @@
       "hora": "19:00",
       "canales": [
         "CMMPlay (Castilla-LM)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Segunda Federación",
+      "ronda": "Grupo 2",
+      "evento": "Espanyol B vs CE Manresa",
+      "local": "Espanyol B",
+      "visitante": "CE Manresa",
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "canales": [
+        "RCD Espanyol YouTube",
+        "Facebook RCD Espanyol",
+        "Twitter @RCDE_La21"
       ]
     },
     {
@@ -3481,6 +3590,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "1ª Autonómica Juvenil",
+      "ronda": "Grupo 1 (Madrid)",
+      "evento": "Real Madrid Academy vs Parla Escuela Academy",
+      "local": "Real Madrid Academy",
+      "visitante": "Parla Escuela Academy",
+      "fecha": "2026-12-20",
+      "hora": "10:00",
+      "canales": [
+        "Real Madrid TV"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Segunda Federación",
       "ronda": "Grupo 3",
       "evento": "Poblense vs Orihuela",
@@ -3696,7 +3818,7 @@
       "fecha": "2026-12-20",
       "hora": "12:00",
       "canales": [
-        "Canal por confirmar"
+        "* SIN TV EN DIRECTO *"
       ]
     },
     {
@@ -3806,6 +3928,19 @@
     {
       "deporte": "Fútbol",
       "competicion": "División Honor Juvenil",
+      "ronda": "Grupo 5",
+      "evento": "Leganés Academy vs Real Madrid Academy",
+      "local": "Leganés Academy",
+      "visitante": "Real Madrid Academy",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "canales": [
+        "Real Madrid TV"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
       "ronda": "Grupo 4",
       "evento": "Sevilla FC Academy vs CD Utrera Academy",
       "local": "Sevilla FC Academy",
@@ -3814,6 +3949,21 @@
       "hora": "12:00",
       "canales": [
         "Sevilla FC +"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
+      "ronda": "Grupo 3",
+      "evento": "Espanyol Academy vs FC Barcelona Academy",
+      "local": "Espanyol Academy",
+      "visitante": "FC Barcelona Academy",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "canales": [
+        "RCD Espanyol YouTube",
+        "Facebook RCD Espanyol",
+        "Twitter @RCDE_La21"
       ]
     },
     {
@@ -3867,6 +4017,19 @@
       "hora": "12:30",
       "canales": [
         "BalONcesto TV PPV"
+      ]
+    },
+    {
+      "deporte": "Atletismo",
+      "competicion": "Cross Venta de Baños",
+      "ronda": null,
+      "evento": "Carrera Masculina",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-20",
+      "hora": "12:30",
+      "canales": [
+        "RTVE Play"
       ]
     },
     {
@@ -3998,6 +4161,7 @@
       "fecha": "2026-12-20",
       "hora": "13:00",
       "canales": [
+        "Deportes TVCanaria YouTube",
         "TV Canaria"
       ]
     },
@@ -4038,6 +4202,7 @@
       "hora": "13:30",
       "canales": [
         "HBO MAX",
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -4125,6 +4290,19 @@
         "Replay YouTube (ver en directo)",
         "IB3 (Baleares)",
         "LaLiga TV M2"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 12",
+      "evento": "Las Palmas C vs Marino",
+      "local": "Las Palmas C",
+      "visitante": "Marino",
+      "fecha": "2026-12-20",
+      "hora": "14:30",
+      "canales": [
+        "Deportes TVCanaria YouTube"
       ]
     },
     {
@@ -4325,6 +4503,7 @@
       "fecha": "2026-12-20",
       "hora": "15:15",
       "canales": [
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -4438,6 +4617,7 @@
       "hora": "16:00",
       "canales": [
         "Aragón Play",
+        "FC Barcelona PPV YouTube",
         "Esport3 (Cataluña)"
       ]
     },
@@ -4521,6 +4701,7 @@
         "Movistar Plus+ (M8): VER PARTIDO",
         "Orange Fútbol 1 (107)",
         "M+ LALIGA HDR (M440 O111)",
+        "M+ LALIGA 2 (M57 O112)",
         "M+ LALIGA 3 (M167 O123)",
         "LaLiga TV Bar"
       ]
@@ -4807,6 +4988,7 @@
       "fecha": "2026-12-20",
       "hora": "18:00",
       "canales": [
+        "Teledeporte",
         "RTVE Play"
       ]
     },
@@ -4974,6 +5156,7 @@
       "canales": [
         "M+ LALIGA (M54 O110)",
         "M+ LALIGA HDR (M440 O111)",
+        "M+ LALIGA 2 (M57 O112)",
         "M+ LALIGA 3 (M167 O123)",
         "LaLiga TV Bar"
       ]

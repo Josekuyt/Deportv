@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-18T14:41:04"
+    "actualizado": "2026-12-18T20:18:47"
   },
   "config": {
     "puntos_por_tier": {
@@ -2555,6 +2555,11 @@
     "Lega Serie A": {
       "deporte": "Baloncesto",
       "tier": "A",
+      "por_revisar": true
+    },
+    "Cross Venta de Baños": {
+      "deporte": "Atletismo",
+      "tier": "C",
       "por_revisar": true
     }
   }
