@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-18T03:59:13",
+    "generado": "2026-12-18T14:41:04",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 384
+    "total_eventos": 405
   },
   "eventos": [
     {
@@ -245,7 +245,8 @@
         "RFEF.es",
         "Teledeporte",
         "RTVE Play",
-        "RFEF TV YouTube"
+        "RFEF TV YouTube",
+        "Marca YouTube"
       ]
     },
     {
@@ -663,6 +664,7 @@
       "hora": "20:30",
       "canales": [
         "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
         "LaLiga TV Bar"
       ]
     },
@@ -1093,6 +1095,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "J1 League",
+      "ronda": null,
+      "evento": "Vissel Kobe vs Yokohama F. Marinos",
+      "local": "Vissel Kobe",
+      "visitante": "Yokohama F. Marinos",
+      "fecha": "2026-12-19",
+      "hora": "07:00",
+      "canales": [
+        "J.LEAGUE International YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "A-League",
       "ronda": null,
       "evento": "Brisbane Roar vs Western Sydney",
@@ -1115,6 +1130,19 @@
       "hora": "07:00",
       "canales": [
         "A-Leagues YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "J1 League",
+      "ronda": null,
+      "evento": "Kawasaki Frontale vs Kashiwa Reysol",
+      "local": "Kawasaki Frontale",
+      "visitante": "Kashiwa Reysol",
+      "fecha": "2026-12-19",
+      "hora": "08:00",
+      "canales": [
+        "J.LEAGUE International YouTube"
       ]
     },
     {
@@ -1224,7 +1252,8 @@
         "Liga U YouTube",
         "DAZN (Ver en directo)",
         "DAZN App Gratis (Ver gratis)",
-        "DAZN Baloncesto 3 (M76 O128)"
+        "DAZN Baloncesto 3 (M76 O128)",
+        "Marca YouTube"
       ]
     },
     {
@@ -1263,7 +1292,8 @@
       "fecha": "2026-12-19",
       "hora": "12:30",
       "canales": [
-        "TV FootballClub (Acceder)"
+        "TV FootballClub (Acceder)",
+        "TV Melilla"
       ]
     },
     {
@@ -1289,6 +1319,7 @@
       "fecha": "2026-12-19",
       "hora": "13:00",
       "canales": [
+        "Aragón Play",
         "RTVE Play"
       ]
     },
@@ -1399,6 +1430,19 @@
         "DAZN (Ver en directo)",
         "DAZN 1 (M72)",
         "DAZN 1 Bar (M148)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Brighton Femenino vs Chelsea Femenino",
+      "local": "Brighton Femenino",
+      "visitante": "Chelsea Femenino",
+      "fecha": "2026-12-19",
+      "hora": "13:45",
+      "canales": [
+        "Barclays Women's Super League YouTube"
       ]
     },
     {
@@ -1635,13 +1679,27 @@
       "deporte": "Fútbol",
       "competicion": "Segunda Federación",
       "ronda": "Grupo 2",
+      "evento": "Girona B vs Reus FC Reddis",
+      "local": "Girona B",
+      "visitante": "Reus FC Reddis",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "canales": [
+        "La Xarxa+"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Segunda Federación",
+      "ronda": "Grupo 2",
       "evento": "CD Ebro vs UD Barbastro",
       "local": "CD Ebro",
       "visitante": "UD Barbastro",
       "fecha": "2026-12-19",
       "hora": "16:00",
       "canales": [
-        "TV FootballClub (Acceder)"
+        "TV FootballClub (Acceder)",
+        "Aragón Play"
       ]
     },
     {
@@ -1848,7 +1906,8 @@
       "hora": "16:30",
       "canales": [
         "Siroko TV",
-        "M+ Baloncesto 2 (M67)"
+        "M+ Baloncesto 2 (M67)",
+        "TVG2 (Galicia)"
       ]
     },
     {
@@ -2056,6 +2115,19 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "Lega Serie A",
+      "ronda": null,
+      "evento": "Napoli Basket vs Pallacanestro Varese",
+      "local": "Napoli Basket",
+      "visitante": "Pallacanestro Varese",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
       "deporte": "Balonmano",
       "competicion": "Liga ASOBAL",
       "ronda": null,
@@ -2095,6 +2167,19 @@
       "hora": "17:00",
       "canales": [
         "TV FootballClub (Acceder)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
+      "ronda": null,
+      "evento": "UD Montecarlo vs Gimnastic Manresa",
+      "local": "UD Montecarlo",
+      "visitante": "Gimnastic Manresa",
+      "fecha": "2026-12-19",
+      "hora": "17:00",
+      "canales": [
+        "Aragón Play"
       ]
     },
     {
@@ -2290,6 +2375,7 @@
       "fecha": "2026-12-19",
       "hora": "18:00",
       "canales": [
+        "FFCV YouTube",
         "La Ocho Mediterráneo"
       ]
     },
@@ -2603,8 +2689,21 @@
       "canales": [
         "TV FootballClub (Acceder)",
         "FANPLAY TV",
-        "TVG (Galicia)",
+        "TVG2 (Galicia)",
         "LaLiga TV M4"
+      ]
+    },
+    {
+      "deporte": "Hockey Patines",
+      "competicion": "OK Liga",
+      "ronda": null,
+      "evento": "CP Vila-Sana vs HC Raxoi",
+      "local": "CP Vila-Sana",
+      "visitante": "HC Raxoi",
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "canales": [
+        "La Xarxa+"
       ]
     },
     {
@@ -2750,7 +2849,8 @@
       "hora": "19:00",
       "canales": [
         "Teledeporte",
-        "RTVE Play"
+        "RTVE Play",
+        "TV Canaria"
       ]
     },
     {
@@ -2939,8 +3039,10 @@
       "canales": [
         "Siroko TV",
         "M+ Baloncesto (M66)",
+        "Aragón Play",
         "Teledeporte",
-        "RTVE Play"
+        "RTVE Play",
+        "Aragón TV"
       ]
     },
     {
@@ -3145,8 +3247,8 @@
       "evento": "River Plate vs Belgrano",
       "local": "River Plate",
       "visitante": "Belgrano",
-      "fecha": "2026-12-20",
-      "hora": "00:00",
+      "fecha": "2026-12-19",
+      "hora": "23:30",
       "canales": [
         "Fanatiz (Ver en directo)",
         "M+ Vamos (11 y 50)",
@@ -3388,6 +3490,19 @@
       "hora": "11:30",
       "canales": [
         "TV FootballClub (Acceder)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 7",
+      "evento": "Trival Valderas vs AD Torrejón",
+      "local": "Trival Valderas",
+      "visitante": "AD Torrejón",
+      "fecha": "2026-12-20",
+      "hora": "11:30",
+      "canales": [
+        "La Otra (Madrid)"
       ]
     },
     {
@@ -3702,6 +3817,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "División Honor Juvenil",
+      "ronda": null,
+      "evento": "Huesca Academy vs Sabadell Academy",
+      "local": "Huesca Academy",
+      "visitante": "Sabadell Academy",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "canales": [
+        "Aragón Play"
+      ]
+    },
+    {
       "deporte": "Fútbol Sala",
       "competicion": "Liga Prime",
       "ronda": "Torneo Apertura",
@@ -3806,6 +3934,32 @@
       "hora": "13:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Man City Femenino vs Everton Femenino",
+      "local": "Man City Femenino",
+      "visitante": "Everton Femenino",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "canales": [
+        "Barclays Women's Super League YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Charlton Athletic Femenino vs Arsenal Femenino",
+      "local": "Charlton Athletic Femenino",
+      "visitante": "Arsenal Femenino",
+      "fecha": "2026-12-20",
+      "hora": "13:00",
+      "canales": [
+        "Barclays Women's Super League YouTube"
       ]
     },
     {
@@ -4014,6 +4168,32 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Liverpool Femenino vs Crystal Palace Femenino",
+      "local": "Liverpool Femenino",
+      "visitante": "Crystal Palace Femenino",
+      "fecha": "2026-12-20",
+      "hora": "15:00",
+      "canales": [
+        "Barclays Women's Super League YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "West Ham Femenino vs Birmingham Femenino",
+      "local": "West Ham Femenino",
+      "visitante": "Birmingham Femenino",
+      "fecha": "2026-12-20",
+      "hora": "15:00",
+      "canales": [
+        "Barclays Women's Super League YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Women's Super League 2",
       "ronda": null,
       "evento": "Sheffield United Femenino vs Sunderland Femenino",
@@ -4150,6 +4330,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "FA Women's Super League",
+      "ronda": null,
+      "evento": "Man Utd Femenino vs Tottenham Femenino",
+      "local": "Man Utd Femenino",
+      "visitante": "Tottenham Femenino",
+      "fecha": "2026-12-20",
+      "hora": "15:30",
+      "canales": [
+        "Barclays Women's Super League YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Bundesliga",
       "ronda": null,
       "evento": "Freiburg vs Stuttgart",
@@ -4244,7 +4437,34 @@
       "fecha": "2026-12-20",
       "hora": "16:00",
       "canales": [
+        "Aragón Play",
         "Esport3 (Cataluña)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga Élite Cataluña",
+      "ronda": null,
+      "evento": "AE Prat vs UA Horta",
+      "local": "AE Prat",
+      "visitante": "UA Horta",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "canales": [
+        "La Xarxa+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketbol Süper Ligi",
+      "ronda": "Liga Regular",
+      "evento": "Anadolu Efes Istanbul vs Bahçeşehir Koleji",
+      "local": "Anadolu Efes Istanbul",
+      "visitante": "Bahçeşehir Koleji",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -4259,6 +4479,32 @@
       "canales": [
         "TV FootballClub (Acceder)",
         "Sevilla FC +"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 17",
+      "evento": "La Almunia vs UD Fraga",
+      "local": "La Almunia",
+      "visitante": "UD Fraga",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "canales": [
+        "Lacronicadeportes.es"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 17",
+      "evento": "CDJ Tamarite vs At. Monzón",
+      "local": "CDJ Tamarite",
+      "visitante": "At. Monzón",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "canales": [
+        "Lacronicadeportes.es"
       ]
     },
     {
@@ -4363,6 +4609,19 @@
     },
     {
       "deporte": "Fútbol",
+      "competicion": "División de Honor Sénior",
+      "ronda": null,
+      "evento": "Montilla CF vs Castilleja CF",
+      "local": "Montilla CF",
+      "visitante": "Castilleja CF",
+      "fecha": "2026-12-20",
+      "hora": "17:00",
+      "canales": [
+        "Web Directo"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
       "competicion": "Segunda Federación",
       "ronda": "Grupo 1",
       "evento": "Marino Luanco vs Arosa SC",
@@ -4399,6 +4658,19 @@
       "canales": [
         "TV FootballClub (Acceder)",
         "CMMPlay (Castilla-LM)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Segunda Federación",
+      "ronda": "Grupo 5",
+      "evento": "G. Segoviana vs Numancia",
+      "local": "G. Segoviana",
+      "visitante": "Numancia",
+      "fecha": "2026-12-20",
+      "hora": "17:00",
+      "canales": [
+        "Web Directo"
       ]
     },
     {
@@ -4734,6 +5006,19 @@
         "LALIGA TV Hypermotion 2 (M59 O121): VER PARTIDO",
         "DAZN (Ver en directo)",
         "LaLiga TV M4"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketbol Süper Ligi",
+      "ronda": "Liga Regular",
+      "evento": "Esenler Erokspor Basketball vs Besiktas JK Istanbul",
+      "local": "Esenler Erokspor Basketball",
+      "visitante": "Besiktas JK Istanbul",
+      "fecha": "2026-12-20",
+      "hora": "18:30",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
