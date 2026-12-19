@@ -1,7 +1,7 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-19T13:51:48",
+    "generado": "2026-12-19T19:30:18",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
     "total_eventos": 389
   },
@@ -1699,19 +1699,6 @@
     },
     {
       "deporte": "Fútbol",
-      "competicion": "Copa de la Reina",
-      "ronda": "3ª Ronda",
-      "evento": "Celta Femenino vs Granada Femenino",
-      "local": "Celta Femenino",
-      "visitante": "Granada Femenino",
-      "fecha": "2026-12-19",
-      "hora": "18:00",
-      "canales": [
-        "RC Celta YouTube"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
       "competicion": "Tercera Federación",
       "ronda": "Grupo 6",
       "evento": "CD Buñol vs Ath. Torrellano",
@@ -3071,6 +3058,19 @@
       "hora": "12:00",
       "canales": [
         "* SIN TV EN DIRECTO *"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Copa de la Reina",
+      "ronda": "3ª Ronda",
+      "evento": "Celta Femenino vs Granada Femenino",
+      "local": "Celta Femenino",
+      "visitante": "Granada Femenino",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "canales": [
+        "RC Celta YouTube"
       ]
     },
     {
