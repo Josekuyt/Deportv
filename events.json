@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-20T03:43:57",
+    "generado": "2026-12-20T14:04:23",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 250
+    "total_eventos": 247
   },
   "eventos": [
     {
@@ -395,19 +395,6 @@
       ]
     },
     {
-      "deporte": "Fútbol",
-      "competicion": "Segunda Federación",
-      "ronda": "Grupo 1",
-      "evento": "Rayo Cantabria vs Bergantiños",
-      "local": "Rayo Cantabria",
-      "visitante": "Bergantiños",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "canales": [
-        "Real Racing Club YouTube"
-      ]
-    },
-    {
       "deporte": "Baloncesto",
       "competicion": "Liga Endesa",
       "ronda": "Liga Regular",
@@ -418,7 +405,8 @@
       "hora": "12:00",
       "canales": [
         "DAZN (Ver en directo)",
-        "DAZN Baloncesto 2 (M75 O127)"
+        "DAZN Baloncesto 2 (M75 O127)",
+        "TV Galicia"
       ]
     },
     {
@@ -478,19 +466,6 @@
     {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
-      "ronda": "Grupo 3",
-      "evento": "Cayón vs CD Naval",
-      "local": "Cayón",
-      "visitante": "CD Naval",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "canales": [
-        "TV FootballClub (Acceder)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Tercera Federación",
       "ronda": "Grupo 10",
       "evento": "CD Utrera vs Tomares",
       "local": "CD Utrera",
@@ -525,19 +500,6 @@
       "hora": "12:00",
       "canales": [
         "TV FootballClub (Acceder)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Tercera Federación",
-      "ronda": "Grupo 8",
-      "evento": "Burgos Promesas vs Unionistas B",
-      "local": "Burgos Promesas",
-      "visitante": "Unionistas B",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "canales": [
-        "Burgos Club de Fútbol YouTube"
       ]
     },
     {
@@ -1714,19 +1676,6 @@
       ]
     },
     {
-      "deporte": "Béisbol",
-      "competicion": "LVBP",
-      "ronda": null,
-      "evento": "Cardenales de Lara vs Leones del Caracas",
-      "local": "Cardenales de Lara",
-      "visitante": "Leones del Caracas",
-      "fecha": "2026-12-20",
-      "hora": "18:00",
-      "canales": [
-        "BeisbolPlay"
-      ]
-    },
-    {
       "deporte": "Fútbol",
       "competicion": "Tercera Federación",
       "ronda": "Grupo 9",
@@ -1993,6 +1942,19 @@
       ]
     },
     {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Cardenales de Lara vs Leones del Caracas",
+      "local": "Cardenales de Lara",
+      "visitante": "Leones del Caracas",
+      "fecha": "2026-12-20",
+      "hora": "19:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "Liga Endesa",
       "ronda": "Liga Regular",
@@ -2246,19 +2208,6 @@
       "deporte": "Béisbol",
       "competicion": "LVBP",
       "ronda": null,
-      "evento": "Navegantes del Magallanes vs Caribes de Anzoátegui",
-      "local": "Navegantes del Magallanes",
-      "visitante": "Caribes de Anzoátegui",
-      "fecha": "2026-12-20",
-      "hora": "22:00",
-      "canales": [
-        "BeisbolPlay"
-      ]
-    },
-    {
-      "deporte": "Béisbol",
-      "competicion": "LVBP",
-      "ronda": null,
       "evento": "Tigres de Aragua vs Bravos de Margarita",
       "local": "Tigres de Aragua",
       "visitante": "Bravos de Margarita",
@@ -2359,6 +2308,19 @@
       "hora": "23:00",
       "canales": [
         "Disney+"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Navegantes del Magallanes vs Caribes de Anzoátegui",
+      "local": "Navegantes del Magallanes",
+      "visitante": "Caribes de Anzoátegui",
+      "fecha": "2026-12-20",
+      "hora": "23:00",
+      "canales": [
+        "BeisbolPlay"
       ]
     },
     {
@@ -2614,7 +2576,8 @@
       "fecha": "2026-12-21",
       "hora": "18:30",
       "canales": [
-        "M+ Vamos 2 (51)"
+        "M+ Vamos 2 (51)",
+        "M+ #Vamos Bar 2 (308)"
       ]
     },
     {
