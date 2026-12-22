@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-22T15:33:50",
+    "generado": "2026-12-22T21:14:52",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 143
+    "total_eventos": 147
   },
   "eventos": [
     {
@@ -327,6 +327,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Primera División Argentina",
+      "ronda": null,
+      "evento": "Sorteo",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "canales": [
+        "LPF Play"
+      ]
+    },
+    {
       "deporte": "Hockey Hierba",
       "competicion": "FIH Pro League",
       "ronda": null,
@@ -627,6 +640,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Primera Nacional Argentina",
+      "ronda": null,
+      "evento": "Sorteo",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-22",
+      "hora": "20:00",
+      "canales": [
+        "LPF Play"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "Basketball Champions League",
       "ronda": "Liga Regular",
@@ -795,6 +821,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Primera B Argentina",
+      "ronda": null,
+      "evento": "Sorteo",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-22",
+      "hora": "21:00",
+      "canales": [
+        "LPF Play"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "Eurocup",
       "ronda": "Liga Regular",
@@ -834,6 +873,19 @@
       "hora": "22:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Primera C",
+      "ronda": null,
+      "evento": "Sorteo",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-22",
+      "hora": "22:00",
+      "canales": [
+        "LPF Play"
       ]
     },
     {
