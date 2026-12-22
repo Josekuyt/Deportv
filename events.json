@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-22T05:38:10",
+    "generado": "2026-12-22T15:33:50",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 119
+    "total_eventos": 143
   },
   "eventos": [
     {
@@ -342,6 +342,19 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Kolossos BC vs BC Rilski Sportist",
+      "local": "Kolossos BC",
+      "visitante": "BC Rilski Sportist",
+      "fecha": "2026-12-22",
+      "hora": "17:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "Basketball Champions League",
       "ronda": "Liga Regular",
       "evento": "Nanterre 92 vs Trabzonspor MP",
@@ -364,6 +377,58 @@
       "hora": "18:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Szolnoki Olaj vs Filou Oostende",
+      "local": "Szolnoki Olaj",
+      "visitante": "Filou Oostende",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Keravnos BC vs SLUC Nancy",
+      "local": "Keravnos BC",
+      "visitante": "SLUC Nancy",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Tartu Ülikool/Rock vs S. Oliver Baskets",
+      "local": "Tartu Ülikool/Rock",
+      "visitante": "S. Oliver Baskets",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "CS Dinamo București BC vs Basket Zielona Góra",
+      "local": "CS Dinamo București BC",
+      "visitante": "Basket Zielona Góra",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -454,12 +519,26 @@
       "deporte": "Baloncesto",
       "competicion": "FIBA Europe Cup",
       "ronda": "Liga Regular",
+      "evento": "MZT Skopje vs Dziki Warszawa",
+      "local": "MZT Skopje",
+      "visitante": "Dziki Warszawa",
+      "fecha": "2026-12-22",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
       "evento": "Patrioti Levice vs Basquet Girona",
       "local": "Patrioti Levice",
       "visitante": "Basquet Girona",
       "fecha": "2026-12-22",
       "hora": "19:00",
       "canales": [
+        "FIBA YouTube",
         "Esport3 (Cataluña)"
       ]
     },
@@ -557,7 +636,8 @@
       "fecha": "2026-12-22",
       "hora": "20:00",
       "canales": [
-        "DAZN (Ver en directo)"
+        "DAZN (Ver en directo)",
+        "ETB1ON"
       ]
     },
     {
@@ -681,7 +761,8 @@
       "canales": [
         "DAZN (Ver en directo)",
         "DAZN 1 (M72)",
-        "DAZN 1 Bar (M148)"
+        "DAZN 1 Bar (M148)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
@@ -725,6 +806,7 @@
       "canales": [
         "M+ Vamos (11 y 50)",
         "M+ #Vamos Bar (307)",
+        "Esport3 (Cataluña)",
         "Esport3 Web"
       ]
     },
@@ -1086,6 +1168,32 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Absheron Lions vs Benfica CB",
+      "local": "Absheron Lions",
+      "visitante": "Benfica CB",
+      "fecha": "2026-12-23",
+      "hora": "16:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Neftchi IK vs BC Lokomotiv Plovdiv",
+      "local": "Neftchi IK",
+      "visitante": "BC Lokomotiv Plovdiv",
+      "fecha": "2026-12-23",
+      "hora": "16:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
       "deporte": "Fútbol",
       "competicion": "Saudi Super Cup",
       "ronda": "Final",
@@ -1096,6 +1204,7 @@
       "hora": "17:00",
       "canales": [
         "M+ Vamos 2 (51)",
+        "M+ #Vamos Bar 2 (308)",
         "M+ Liga de Campeones (M60 O115)"
       ]
     },
@@ -1156,6 +1265,58 @@
     },
     {
       "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "VEF Riga vs Fribourg Olympic",
+      "local": "VEF Riga",
+      "visitante": "Fribourg Olympic",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BK Opava vs Promitheas Patras BC",
+      "local": "BK Opava",
+      "visitante": "Promitheas Patras BC",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "CSM Oradea vs AO Mykonos",
+      "local": "CSM Oradea",
+      "visitante": "AO Mykonos",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "AEK Larnaca BC vs Iraklis BC",
+      "local": "AEK Larnaca BC",
+      "visitante": "Iraklis BC",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
       "competicion": "Basketball Champions League",
       "ronda": "Liga Regular",
       "evento": "FC Porto CB vs Telekom Baskets Bonn",
@@ -1165,6 +1326,127 @@
       "hora": "18:30",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Kalev Cramo vs Elan Chalon",
+      "local": "BC Kalev Cramo",
+      "visitante": "Elan Chalon",
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Bakken Bears vs Denizli Basket",
+      "local": "Bakken Bears",
+      "visitante": "Denizli Basket",
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Trepca vs TBB Trier",
+      "local": "BC Trepca",
+      "visitante": "TBB Trier",
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Play-Out",
+      "evento": "Casademont Zaragoza B vs Monbus Obradoiro B",
+      "local": "Casademont Zaragoza B",
+      "visitante": "Monbus Obradoiro B",
+      "fecha": "2026-12-23",
+      "hora": "18:30",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "Aragón Play",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "King Szczecin vs BC Parnu Sadam",
+      "local": "King Szczecin",
+      "visitante": "BC Parnu Sadam",
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "KK Split vs BC Batumi",
+      "local": "KK Split",
+      "visitante": "BC Batumi",
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Prievidza vs Lions de Genève",
+      "local": "BC Prievidza",
+      "visitante": "Lions de Genève",
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Bashkimi vs Manisa BBSK",
+      "local": "BC Bashkimi",
+      "visitante": "Manisa BBSK",
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "BC Vienna vs Nitra Blue Wings",
+      "local": "BC Vienna",
+      "visitante": "Nitra Blue Wings",
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -1234,6 +1516,19 @@
       "hora": "20:00",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Manchester Basketball vs Valmiera Glass Via",
+      "local": "Manchester Basketball",
+      "visitante": "Valmiera Glass Via",
+      "fecha": "2026-12-23",
+      "hora": "20:00",
+      "canales": [
+        "FIBA YouTube"
       ]
     },
     {
@@ -1316,6 +1611,34 @@
       "hora": "20:30",
       "canales": [
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "FIBA Europe Cup",
+      "ronda": "Liga Regular",
+      "evento": "Sporting CP CB vs Esenler Erokspor Basketball",
+      "local": "Sporting CP CB",
+      "visitante": "Esenler Erokspor Basketball",
+      "fecha": "2026-12-23",
+      "hora": "20:30",
+      "canales": [
+        "FIBA YouTube"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Play-Out",
+      "evento": "Joventut Badalona B vs Valencia Basket B",
+      "local": "Joventut Badalona B",
+      "visitante": "Valencia Basket B",
+      "fecha": "2026-12-23",
+      "hora": "20:30",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
       ]
     },
     {
