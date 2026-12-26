@@ -1,136 +1,11 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-25T21:06:30",
+    "generado": "2026-12-26T04:40:07",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 154
+    "total_eventos": 199
   },
   "eventos": [
-    {
-      "deporte": "Fútbol Americano",
-      "competicion": "NFL",
-      "ronda": "Liga Regular",
-      "evento": "Philadelphia Eagles vs Houston Texans",
-      "local": "Philadelphia Eagles",
-      "visitante": "Houston Texans",
-      "fecha": "2026-12-25",
-      "hora": "02:15",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "DAZN 2 (M73)"
-      ]
-    },
-    {
-      "deporte": "Ciclismo",
-      "competicion": "Superprestige Ciclocross",
-      "ronda": null,
-      "evento": "Heusden-Zolder (Bélgica) Carrera femenina",
-      "local": null,
-      "visitante": null,
-      "fecha": "2026-12-25",
-      "hora": "13:35",
-      "canales": [
-        "HBO MAX",
-        "DAZN (Ver en directo)",
-        "Eurosport 1"
-      ]
-    },
-    {
-      "deporte": "Ciclismo",
-      "competicion": "Superprestige Ciclocross",
-      "ronda": null,
-      "evento": "Heusden-Zolder (Bélgica) Carrera masculina",
-      "local": null,
-      "visitante": null,
-      "fecha": "2026-12-25",
-      "hora": "15:05",
-      "canales": [
-        "HBO MAX",
-        "DAZN (Ver en directo)",
-        "Eurosport 1"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "New York Knicks vs San Antonio Spurs",
-      "local": "New York Knicks",
-      "visitante": "San Antonio Spurs",
-      "fecha": "2026-12-25",
-      "hora": "18:00",
-      "canales": [
-        "NBA League Pass",
-        "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)",
-        "Movistar Plus+ (M8): VER PARTIDO",
-        "DAZN Baloncesto (M74 O126)"
-      ]
-    },
-    {
-      "deporte": "Fútbol Americano",
-      "competicion": "NFL",
-      "ronda": "Liga Regular",
-      "evento": "Chicago Bears vs Green Bay Packers",
-      "local": "Chicago Bears",
-      "visitante": "Green Bay Packers",
-      "fecha": "2026-12-25",
-      "hora": "19:00",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "Netflix"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Boston Celtics vs Miami Heat",
-      "local": "Boston Celtics",
-      "visitante": "Miami Heat",
-      "fecha": "2026-12-25",
-      "hora": "20:30",
-      "canales": [
-        "NBA League Pass",
-        "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)",
-        "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)",
-        "DAZN Baloncesto 2 (M75 O127)"
-      ]
-    },
-    {
-      "deporte": "Fútbol Americano",
-      "competicion": "NFL",
-      "ronda": "Liga Regular",
-      "evento": "Denver Broncos vs Buffalo Bills",
-      "local": "Denver Broncos",
-      "visitante": "Buffalo Bills",
-      "fecha": "2026-12-25",
-      "hora": "22:30",
-      "canales": [
-        "DAZN (Ver en directo)",
-        "Netflix"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Los Angeles Lakers vs Philadelphia 76ers",
-      "local": "Los Angeles Lakers",
-      "visitante": "Philadelphia 76ers",
-      "fecha": "2026-12-25",
-      "hora": "23:00",
-      "canales": [
-        "NBA League Pass",
-        "DAZN (Ver en directo)",
-        "DAZN App Gratis (Ver gratis)",
-        "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)",
-        "DAZN Baloncesto 3 (M76 O128)"
-      ]
-    },
     {
       "deporte": "Baloncesto",
       "competicion": "NBA",
@@ -2243,6 +2118,752 @@
       "hora": "23:30",
       "canales": [
         "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Columbus Blue Jackets vs Edmonton Oilers",
+      "local": "Columbus Blue Jackets",
+      "visitante": "Edmonton Oilers",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Miami Heat vs Charlotte Hornets",
+      "local": "Miami Heat",
+      "visitante": "Charlotte Hornets",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass",
+        "DAZN (Ver en directo)",
+        "DAZN Baloncesto 3 (M76 O128)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Orlando Magic vs Milwaukee Bucks",
+      "local": "Orlando Magic",
+      "visitante": "Milwaukee Bucks",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Cleveland Cavaliers vs Washington Wizards",
+      "local": "Cleveland Cavaliers",
+      "visitante": "Washington Wizards",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "New York Knicks vs Brooklyn Nets",
+      "local": "New York Knicks",
+      "visitante": "Brooklyn Nets",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Sacramento Kings vs Utah Jazz",
+      "local": "Sacramento Kings",
+      "visitante": "Utah Jazz",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "New York Islanders vs Ottawa Senators",
+      "local": "New York Islanders",
+      "visitante": "Ottawa Senators",
+      "fecha": "2026-12-28",
+      "hora": "01:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "New Jersey Devils vs Boston Bruins",
+      "local": "New Jersey Devils",
+      "visitante": "Boston Bruins",
+      "fecha": "2026-12-28",
+      "hora": "01:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Montréal Canadiens vs Dallas Stars",
+      "local": "Montréal Canadiens",
+      "visitante": "Dallas Stars",
+      "fecha": "2026-12-28",
+      "hora": "01:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "San Antonio Spurs vs Atlanta Hawks",
+      "local": "San Antonio Spurs",
+      "visitante": "Atlanta Hawks",
+      "fecha": "2026-12-28",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Detroit Pistons vs Portland Trail Blazers",
+      "local": "Detroit Pistons",
+      "visitante": "Portland Trail Blazers",
+      "fecha": "2026-12-28",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Anaheim Ducks vs Colorado Avalanche",
+      "local": "Anaheim Ducks",
+      "visitante": "Colorado Avalanche",
+      "fecha": "2026-12-28",
+      "hora": "02:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Denver Nuggets vs Indiana Pacers",
+      "local": "Denver Nuggets",
+      "visitante": "Indiana Pacers",
+      "fecha": "2026-12-28",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Fútbol Americano",
+      "competicion": "NFL",
+      "ronda": "Liga Regular",
+      "evento": "Dallas Cowboys vs Jacksonville Jaguars",
+      "local": "Dallas Cowboys",
+      "visitante": "Jacksonville Jaguars",
+      "fecha": "2026-12-28",
+      "hora": "02:20",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "Mediaset Infinity",
+        "DAZN 2 (M73)",
+        "Cuatro"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Golden State Warriors vs Minnesota Timberwolves",
+      "local": "Golden State Warriors",
+      "visitante": "Minnesota Timberwolves",
+      "fecha": "2026-12-28",
+      "hora": "02:30",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Los Angeles Lakers vs Memphis Grizzlies",
+      "local": "Los Angeles Lakers",
+      "visitante": "Memphis Grizzlies",
+      "fecha": "2026-12-28",
+      "hora": "03:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Los Angeles Clippers vs Philadelphia 76ers",
+      "local": "Los Angeles Clippers",
+      "visitante": "Philadelphia 76ers",
+      "fecha": "2026-12-28",
+      "hora": "03:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "A-League Women",
+      "ronda": null,
+      "evento": "Western Sydney Women vs Canberra United Women",
+      "local": "Western Sydney Women",
+      "visitante": "Canberra United Women",
+      "fecha": "2026-12-28",
+      "hora": "07:00",
+      "canales": [
+        "A-Leagues YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "A-League",
+      "ronda": null,
+      "evento": "Sydney FC vs Macarthur FC",
+      "local": "Sydney FC",
+      "visitante": "Macarthur FC",
+      "fecha": "2026-12-28",
+      "hora": "09:00",
+      "canales": [
+        "A-Leagues YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Villarreal Academy vs Getafe Academy",
+      "local": "Villarreal Academy",
+      "visitante": "Getafe Academy",
+      "fecha": "2026-12-28",
+      "hora": "10:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Juventus Academy vs Inter Milan Academy",
+      "local": "Juventus Academy",
+      "visitante": "Inter Milan Academy",
+      "fecha": "2026-12-28",
+      "hora": "11:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "B. Dortmund Academy vs Tenerife Academy",
+      "local": "B. Dortmund Academy",
+      "visitante": "Tenerife Academy",
+      "fecha": "2026-12-28",
+      "hora": "11:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Las Palmas Academy vs PSG Academy",
+      "local": "Las Palmas Academy",
+      "visitante": "PSG Academy",
+      "fecha": "2026-12-28",
+      "hora": "12:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Sevilla FC Academy vs Real Betis Academy",
+      "local": "Sevilla FC Academy",
+      "visitante": "Real Betis Academy",
+      "fecha": "2026-12-28",
+      "hora": "12:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Bayer Leverkusen Academy vs Elche Academy",
+      "local": "Bayer Leverkusen Academy",
+      "visitante": "Elche Academy",
+      "fecha": "2026-12-28",
+      "hora": "13:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "Real Madrid Academy vs At. Madrid Academy",
+      "local": "Real Madrid Academy",
+      "visitante": "At. Madrid Academy",
+      "fecha": "2026-12-28",
+      "hora": "13:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": "Fase de grupos",
+      "evento": "FC Barcelona Academy vs Espanyol Academy",
+      "local": "FC Barcelona Academy",
+      "visitante": "Espanyol Academy",
+      "fecha": "2026-12-28",
+      "hora": "14:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Carlisle Utd. vs Hartlepool United",
+      "local": "Carlisle Utd.",
+      "visitante": "Hartlepool United",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Halifax Town vs Scunthorpe Utd.",
+      "local": "Halifax Town",
+      "visitante": "Scunthorpe Utd.",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Altrincham vs Barrow",
+      "local": "Altrincham",
+      "visitante": "Barrow",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Sutton United vs Southend Utd.",
+      "local": "Sutton United",
+      "visitante": "Southend Utd.",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Woking vs Yeovil Town",
+      "local": "Woking",
+      "visitante": "Yeovil Town",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "AFC Fylde vs Gateshead",
+      "local": "AFC Fylde",
+      "visitante": "Gateshead",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Hornchurch FC vs Boreham Wood",
+      "local": "Hornchurch FC",
+      "visitante": "Boreham Wood",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Worthing FC vs Aldershot",
+      "local": "Worthing FC",
+      "visitante": "Aldershot",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League",
+      "ronda": null,
+      "evento": "Tamworth FC vs Kidderminster",
+      "local": "Tamworth FC",
+      "visitante": "Kidderminster",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Dubai Globe Soccer Awards",
+      "ronda": null,
+      "evento": "2026 Edition Atlantis The Palm (Dubai)",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League North",
+      "ronda": null,
+      "evento": "Southport vs Chester FC",
+      "local": "Southport",
+      "visitante": "Chester FC",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League North",
+      "ronda": null,
+      "evento": "Merthyr Town vs Brackley Town",
+      "local": "Merthyr Town",
+      "visitante": "Brackley Town",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League South",
+      "ronda": null,
+      "evento": "Dagenham & Redbridge vs Maidstone Utd",
+      "local": "Dagenham & Redbridge",
+      "visitante": "Maidstone Utd",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "National League South",
+      "ronda": null,
+      "evento": "Weston-super-Mare AFC vs Truro City",
+      "local": "Weston-super-Mare AFC",
+      "visitante": "Truro City",
+      "fecha": "2026-12-28",
+      "hora": "16:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Basketbol Süper Ligi",
+      "ronda": "Liga Regular",
+      "evento": "Frutti Extra Bursaspor vs Petkimspor Kulübü",
+      "local": "Frutti Extra Bursaspor",
+      "visitante": "Petkimspor Kulübü",
+      "fecha": "2026-12-28",
+      "hora": "17:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Six Kings Slam",
+      "ronda": "Semifinales",
+      "evento": "C. Alcaraz vs TBD",
+      "local": "C. Alcaraz",
+      "visitante": "TBD",
+      "fecha": "2026-12-28",
+      "hora": "17:30",
+      "canales": [
+        "Netflix"
+      ]
+    },
+    {
+      "deporte": "Rugby U",
+      "competicion": "Gallagher Premiership",
+      "ronda": null,
+      "evento": "Harlequins vs Northampton Saints",
+      "local": "Harlequins",
+      "visitante": "Northampton Saints",
+      "fecha": "2026-12-28",
+      "hora": "18:00",
+      "canales": [
+        "M+ Deportes (63)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": null,
+      "evento": "1/4 de Final",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-28",
+      "hora": "18:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "M+ Vamos (11 y 50)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": null,
+      "evento": "1/4 de Final",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "M+ Vamos (11 y 50)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga portuguesa",
+      "ronda": null,
+      "evento": "Marítimo vs SC Braga",
+      "local": "Marítimo",
+      "visitante": "SC Braga",
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Voleibol",
+      "competicion": "Supercopa de España",
+      "ronda": null,
+      "evento": "CV Guaguas vs CV Manacor",
+      "local": "CV Guaguas",
+      "visitante": "CV Manacor",
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "canales": [
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Six Kings Slam",
+      "ronda": "Semifinales",
+      "evento": "TBD vs N. Djokovic",
+      "local": "TBD",
+      "visitante": "N. Djokovic",
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "canales": [
+        "Netflix"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": null,
+      "evento": "1/4 de Final",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-28",
+      "hora": "19:30",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "M+ Vamos (11 y 50)"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Minnesota Wild vs Vegas Golden Knights",
+      "local": "Minnesota Wild",
+      "visitante": "Vegas Golden Knights",
+      "fecha": "2026-12-28",
+      "hora": "20:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Futures",
+      "ronda": null,
+      "evento": "1/4 de Final",
+      "local": null,
+      "visitante": null,
+      "fecha": "2026-12-28",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "DAZN LaLiga (M55 O113)",
+        "M+ LALIGA (M54 O110)",
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "M+ Vamos (11 y 50)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Liga portuguesa",
+      "ronda": null,
+      "evento": "FC Porto vs CD Nacional",
+      "local": "FC Porto",
+      "visitante": "CD Nacional",
+      "fecha": "2026-12-28",
+      "hora": "21:45",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     }
   ]
