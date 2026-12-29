@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2026-12-29T05:58:34",
+    "generado": "2026-12-29T16:13:34",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 124
+    "total_eventos": 139
   },
   "eventos": [
     {
@@ -184,19 +184,6 @@
     },
     {
       "deporte": "Fútbol",
-      "competicion": "Aragón Cup",
-      "ronda": null,
-      "evento": "Fases Finales",
-      "local": null,
-      "visitante": null,
-      "fecha": "2026-12-29",
-      "hora": "10:00",
-      "canales": [
-        "Aragón Play"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
       "competicion": "LaLiga Futures",
       "ronda": "Semifinales",
       "evento": "Juventus Academy vs Real Madrid Academy",
@@ -211,6 +198,7 @@
         "M+ LALIGA (M54 O110)",
         "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
         "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)",
         "Teledeporte",
         "RTVE Play"
       ]
@@ -231,8 +219,22 @@
         "M+ LALIGA (M54 O110)",
         "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
         "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)",
         "Teledeporte",
         "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Aragón Cup",
+      "ronda": "Fases Finales",
+      "evento": "Rayo Vallecano Academy vs Valencia CF Academy",
+      "local": "Rayo Vallecano Academy",
+      "visitante": "Valencia CF Academy",
+      "fecha": "2026-12-29",
+      "hora": "13:00",
+      "canales": [
+        "Aragón Play"
       ]
     },
     {
@@ -340,10 +342,10 @@
     {
       "deporte": "Fútbol",
       "competicion": "LaLiga Futures",
-      "ronda": null,
-      "evento": "3er Puesto",
-      "local": null,
-      "visitante": null,
+      "ronda": "3er Puesto",
+      "evento": "Juventus Academy vs PSG Academy",
+      "local": "Juventus Academy",
+      "visitante": "PSG Academy",
       "fecha": "2026-12-29",
       "hora": "19:30",
       "canales": [
@@ -473,10 +475,10 @@
     {
       "deporte": "Fútbol",
       "competicion": "LaLiga Futures",
-      "ronda": null,
-      "evento": "Final",
-      "local": null,
-      "visitante": null,
+      "ronda": "Final",
+      "evento": "Real Madrid Academy vs Real Betis Academy",
+      "local": "Real Madrid Academy",
+      "visitante": "Real Betis Academy",
       "fecha": "2026-12-29",
       "hora": "20:00",
       "canales": [
@@ -684,6 +686,19 @@
       ]
     },
     {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Tiburones de la Guaira vs Navegantes del Magallanes",
+      "local": "Tiburones de la Guaira",
+      "visitante": "Navegantes del Magallanes",
+      "fecha": "2026-12-30",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
       "deporte": "Baloncesto",
       "competicion": "NCAA Women",
       "ronda": null,
@@ -692,6 +707,19 @@
       "visitante": "Michigan",
       "fecha": "2026-12-30",
       "hora": "00:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Radford Highlanders vs Maryland",
+      "local": "Radford Highlanders",
+      "visitante": "Maryland",
+      "fecha": "2026-12-30",
+      "hora": "00:30",
       "canales": [
         "DAZN (Ver en directo)"
       ]
@@ -801,6 +829,32 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Chicago State vs Northwestern",
+      "local": "Chicago State",
+      "visitante": "Northwestern",
+      "fecha": "2026-12-30",
+      "hora": "02:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Michigan State vs University of Pennsylvania",
+      "local": "Michigan State",
+      "visitante": "University of Pennsylvania",
+      "fecha": "2026-12-30",
+      "hora": "02:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
       "deporte": "Ishockey",
       "competicion": "NHL",
       "ronda": "Liga Regular",
@@ -866,6 +920,19 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "South Dakota vs Iowa",
+      "local": "South Dakota",
+      "visitante": "Iowa",
+      "fecha": "2026-12-30",
+      "hora": "02:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
       "deporte": "Ishockey",
       "competicion": "NHL",
       "ronda": "Liga Regular",
@@ -902,6 +969,19 @@
       "hora": "03:40",
       "canales": [
         "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "San Diego State vs UCLA",
+      "local": "San Diego State",
+      "visitante": "UCLA",
+      "fecha": "2026-12-30",
+      "hora": "04:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -986,6 +1066,19 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 9",
+      "evento": "Cantoria 2017 CF vs UD San Pedro",
+      "local": "Cantoria 2017 CF",
+      "visitante": "UD San Pedro",
+      "fecha": "2026-12-30",
+      "hora": "17:00",
+      "canales": [
+        "TV FootballClub (Acceder)"
+      ]
+    },
+    {
       "deporte": "Tenis",
       "competicion": "Six Kings Slam",
       "ronda": "3er Puesto",
@@ -996,6 +1089,19 @@
       "hora": "17:30",
       "canales": [
         "Netflix"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Toledo Rockets vs Michigan",
+      "local": "Toledo Rockets",
+      "visitante": "Michigan",
+      "fecha": "2026-12-30",
+      "hora": "18:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -1098,6 +1204,19 @@
         "DAZN (Ver en directo)",
         "DAZN Baloncesto 3 (M76 O128)",
         "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "New Haven vs Nebraska",
+      "local": "New Haven",
+      "visitante": "Nebraska",
+      "fecha": "2026-12-30",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -1411,6 +1530,20 @@
       ]
     },
     {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Oregon vs Ohio State",
+      "local": "Oregon",
+      "visitante": "Ohio State",
+      "fecha": "2026-12-30",
+      "hora": "22:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
       "deporte": "Ishockey",
       "competicion": "NHL",
       "ronda": "Liga Regular",
@@ -1421,6 +1554,32 @@
       "hora": "22:00",
       "canales": [
         "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Providence vs St. John's",
+      "local": "Providence",
+      "visitante": "St. John's",
+      "fecha": "2026-12-31",
+      "hora": "00:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "USC vs Purdue",
+      "local": "USC",
+      "visitante": "Purdue",
+      "fecha": "2026-12-31",
+      "hora": "00:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -1473,6 +1632,32 @@
       "hora": "01:30",
       "canales": [
         "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Xavier vs Georgetown",
+      "local": "Xavier",
+      "visitante": "Georgetown",
+      "fecha": "2026-12-31",
+      "hora": "02:00",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Colorado State vs Wisconsin Badgers",
+      "local": "Colorado State",
+      "visitante": "Wisconsin Badgers",
+      "fecha": "2026-12-31",
+      "hora": "02:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     },
     {
@@ -1727,6 +1912,19 @@
       "canales": [
         "NBA League Pass",
         "Amazon Prime Video (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA Women",
+      "ronda": null,
+      "evento": "U Connecticut vs Xavier",
+      "local": "U Connecticut",
+      "visitante": "Xavier",
+      "fecha": "2026-12-31",
+      "hora": "23:00",
+      "canales": [
+        "DAZN (Ver en directo)"
       ]
     }
   ]
