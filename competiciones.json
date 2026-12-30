@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2026-12-29T05:58:34"
+    "actualizado": "2026-12-30T04:59:52"
   },
   "config": {
     "puntos_por_tier": {
@@ -2581,6 +2581,11 @@
     },
     "Aragón Cup": {
       "deporte": "Fútbol",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "United Cup": {
+      "deporte": "Tenis",
       "tier": "C",
       "por_revisar": true
     }
