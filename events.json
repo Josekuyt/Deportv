@@ -1,9 +1,9 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2027-01-01T05:27:43",
+    "generado": "2027-01-01T16:22:01",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 244
+    "total_eventos": 246
   },
   "eventos": [
     {
@@ -290,6 +290,20 @@
       ]
     },
     {
+      "deporte": "Fútbol",
+      "competicion": "Saudi Pro League",
+      "ronda": null,
+      "evento": "Al Nassr vs Al Hilal",
+      "local": "Al Nassr",
+      "visitante": "Al Hilal",
+      "fecha": "2027-01-01",
+      "hora": "18:30",
+      "canales": [
+        "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)"
+      ]
+    },
+    {
       "deporte": "Ishockey",
       "competicion": "NHL",
       "ronda": "Liga Regular",
@@ -573,8 +587,8 @@
       "deporte": "Tenis",
       "competicion": "United Cup",
       "ronda": "Fase de grupos",
-      "evento": "L. Noskova vs M. Sakkari",
-      "local": "L. Noskova",
+      "evento": "L. Samson vs M. Sakkari",
+      "local": "L. Samson",
       "visitante": "M. Sakkari",
       "fecha": "2027-01-02",
       "hora": "07:30",
@@ -2680,6 +2694,19 @@
       "canales": [
         "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
         "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "División de Honor Sénior",
+      "ronda": null,
+      "evento": "Montilla CF vs Palma del Río CF",
+      "local": "Montilla CF",
+      "visitante": "Palma del Río CF",
+      "fecha": "2027-01-03",
+      "hora": "17:00",
+      "canales": [
+        "Web Directo"
       ]
     },
     {
