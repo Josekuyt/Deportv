@@ -1,386 +1,11 @@
 {
   "meta": {
     "fuente": "https://www.futbolenlatv.es/deporte",
-    "generado": "2027-01-01T16:22:01",
+    "generado": "2027-01-02T04:55:17",
     "descripcion": "Programacion deportiva en TV extraida de futbolenlatv.es. MVP 0.1.",
-    "total_eventos": 246
+    "total_eventos": 260
   },
   "eventos": [
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Utah Mammoth vs Colorado Avalanche",
-      "local": "Utah Mammoth",
-      "visitante": "Colorado Avalanche",
-      "fecha": "2027-01-01",
-      "hora": "00:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Sacramento Kings vs Brooklyn Nets",
-      "local": "Sacramento Kings",
-      "visitante": "Brooklyn Nets",
-      "fecha": "2027-01-01",
-      "hora": "00:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NCAA",
-      "ronda": null,
-      "evento": "U Connecticut vs Butler",
-      "local": "U Connecticut",
-      "visitante": "Butler",
-      "fecha": "2027-01-01",
-      "hora": "01:00",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Calgary Flames vs Winnipeg Jets",
-      "local": "Calgary Flames",
-      "visitante": "Winnipeg Jets",
-      "fecha": "2027-01-01",
-      "hora": "02:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "New Orleans Pelicans vs Los Angeles Lakers",
-      "local": "New Orleans Pelicans",
-      "visitante": "Los Angeles Lakers",
-      "fecha": "2027-01-01",
-      "hora": "02:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Oklahoma C. Thunder vs Miami Heat",
-      "local": "Oklahoma C. Thunder",
-      "visitante": "Miami Heat",
-      "fecha": "2027-01-01",
-      "hora": "02:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Fútbol Americano",
-      "competicion": "NFL",
-      "ronda": "Liga Regular",
-      "evento": "Cincinnati Bengals vs Baltimore Ravens",
-      "local": "Cincinnati Bengals",
-      "visitante": "Baltimore Ravens",
-      "fecha": "2027-01-01",
-      "hora": "02:15",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Dallas Stars vs New York Rangers",
-      "local": "Dallas Stars",
-      "visitante": "New York Rangers",
-      "fecha": "2027-01-01",
-      "hora": "03:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "D. Prizmic vs A. Shevchenko",
-      "local": "D. Prizmic",
-      "visitante": "A. Shevchenko",
-      "fecha": "2027-01-01",
-      "hora": "03:00",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Phoenix Suns vs New York Knicks",
-      "local": "Phoenix Suns",
-      "visitante": "New York Knicks",
-      "fecha": "2027-01-01",
-      "hora": "03:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "D. Vekic vs Y. Putintseva",
-      "local": "D. Vekic",
-      "visitante": "Y. Putintseva",
-      "fecha": "2027-01-01",
-      "hora": "04:30",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "A-League",
-      "ronda": null,
-      "evento": "Auckland FC vs Adelaide Utd.",
-      "local": "Auckland FC",
-      "visitante": "Adelaide Utd.",
-      "fecha": "2027-01-01",
-      "hora": "05:00",
-      "canales": [
-        "A-Leagues YouTube"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "Croacia vs Kazajistán",
-      "local": "Croacia",
-      "visitante": "Kazajistán",
-      "fecha": "2027-01-01",
-      "hora": "06:30",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "A-League Women",
-      "ronda": null,
-      "evento": "Newcastle Jets Women vs Wellington Phoenix Women",
-      "local": "Newcastle Jets Women",
-      "visitante": "Wellington Phoenix Women",
-      "fecha": "2027-01-01",
-      "hora": "07:00",
-      "canales": [
-        "A-Leagues YouTube"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "A-League",
-      "ronda": null,
-      "evento": "Western Sydney vs Macarthur FC",
-      "local": "Western Sydney",
-      "visitante": "Macarthur FC",
-      "fecha": "2027-01-01",
-      "hora": "09:00",
-      "canales": [
-        "A-Leagues YouTube"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "M. Chwalinska vs B. Bencic",
-      "local": "M. Chwalinska",
-      "visitante": "B. Bencic",
-      "fecha": "2027-01-01",
-      "hora": "10:00",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "H. Hurkacz vs J. Kym",
-      "local": "H. Hurkacz",
-      "visitante": "J. Kym",
-      "fecha": "2027-01-01",
-      "hora": "11:30",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Tenis",
-      "competicion": "United Cup",
-      "ronda": "Fase de grupos",
-      "evento": "Polonia vs Suiza",
-      "local": "Polonia",
-      "visitante": "Suiza",
-      "fecha": "2027-01-01",
-      "hora": "13:30",
-      "canales": [
-        "ATP Tennis TV",
-        "Tennis Channel - Orange TV (131)"
-      ]
-    },
-    {
-      "deporte": "Ciclismo",
-      "competicion": "X2O Trofee Ciclocross",
-      "ronda": null,
-      "evento": "Baal / GP Sven Nys (Bélgica) Carrera femenina",
-      "local": null,
-      "visitante": null,
-      "fecha": "2027-01-01",
-      "hora": "13:45",
-      "canales": [
-        "HBO MAX",
-        "DAZN (Ver en directo)",
-        "Eurosport 2"
-      ]
-    },
-    {
-      "deporte": "Ciclismo",
-      "competicion": "X2O Trofee Ciclocross",
-      "ronda": null,
-      "evento": "Baal / GP Sven Nys (Bélgica) Carrera masculina",
-      "local": null,
-      "visitante": null,
-      "fecha": "2027-01-01",
-      "hora": "15:00",
-      "canales": [
-        "HBO MAX",
-        "DAZN (Ver en directo)",
-        "Eurosport 2"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "Basketbol Süper Ligi",
-      "ronda": "Liga Regular",
-      "evento": "Manisa BBSK vs Bandırma Bordo Basketbol",
-      "local": "Manisa BBSK",
-      "visitante": "Bandırma Bordo Basketbol",
-      "fecha": "2027-01-01",
-      "hora": "17:00",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Saudi Pro League",
-      "ronda": null,
-      "evento": "Al Nassr vs Al Hilal",
-      "local": "Al Nassr",
-      "visitante": "Al Hilal",
-      "fecha": "2027-01-01",
-      "hora": "18:30",
-      "canales": [
-        "M+ Vamos (11 y 50)",
-        "M+ #Vamos Bar (307)"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Nashville Predators vs Florida Panthers",
-      "local": "Nashville Predators",
-      "visitante": "Florida Panthers",
-      "fecha": "2027-01-01",
-      "hora": "20:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Chicago Blackhawks vs Boston Bruins",
-      "local": "Chicago Blackhawks",
-      "visitante": "Boston Bruins",
-      "fecha": "2027-01-01",
-      "hora": "21:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "Premier League",
-      "ronda": null,
-      "evento": "Leeds Utd vs Everton",
-      "local": "Leeds Utd",
-      "visitante": "Everton",
-      "fecha": "2027-01-01",
-      "hora": "21:00",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "Anaheim Ducks vs New Jersey Devils",
-      "local": "Anaheim Ducks",
-      "visitante": "New Jersey Devils",
-      "fecha": "2027-01-01",
-      "hora": "22:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Ishockey",
-      "competicion": "NHL",
-      "ronda": "Liga Regular",
-      "evento": "San Jose Sharks vs Philadelphia Flyers",
-      "local": "San Jose Sharks",
-      "visitante": "Philadelphia Flyers",
-      "fecha": "2027-01-01",
-      "hora": "22:00",
-      "canales": [
-        "Disney+"
-      ]
-    },
-    {
-      "deporte": "Baloncesto",
-      "competicion": "NBA",
-      "ronda": "Liga Regular",
-      "evento": "Washington Wizards vs San Antonio Spurs",
-      "local": "Washington Wizards",
-      "visitante": "San Antonio Spurs",
-      "fecha": "2027-01-01",
-      "hora": "23:00",
-      "canales": [
-        "NBA League Pass"
-      ]
-    },
     {
       "deporte": "Ishockey",
       "competicion": "NHL",
@@ -891,19 +516,6 @@
       "deporte": "Fútbol",
       "competicion": "National League",
       "ronda": null,
-      "evento": "Forest Green Rovers vs Barrow",
-      "local": "Forest Green Rovers",
-      "visitante": "Barrow",
-      "fecha": "2027-01-02",
-      "hora": "16:00",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "National League",
-      "ronda": null,
       "evento": "Altrincham vs Yeovil Town",
       "local": "Altrincham",
       "visitante": "Yeovil Town",
@@ -959,19 +571,6 @@
       "evento": "Boston United vs Eastleigh FC",
       "local": "Boston United",
       "visitante": "Eastleigh FC",
-      "fecha": "2027-01-02",
-      "hora": "16:00",
-      "canales": [
-        "DAZN (Ver en directo)"
-      ]
-    },
-    {
-      "deporte": "Fútbol",
-      "competicion": "National League",
-      "ronda": null,
-      "evento": "Hornchurch FC vs Hartlepool United",
-      "local": "Hornchurch FC",
-      "visitante": "Hartlepool United",
       "fecha": "2027-01-02",
       "hora": "16:00",
       "canales": [
@@ -1607,6 +1206,19 @@
       ]
     },
     {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Cardenales de Lara vs Tigres de Aragua",
+      "local": "Cardenales de Lara",
+      "visitante": "Tigres de Aragua",
+      "fecha": "2027-01-03",
+      "hora": "00:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
       "deporte": "Tenis",
       "competicion": "United Cup",
       "ronda": "Fase de grupos",
@@ -1709,6 +1321,19 @@
       "hora": "01:00",
       "canales": [
         "Disney+"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Leones del Caracas vs Tiburones de la Guaira",
+      "local": "Leones del Caracas",
+      "visitante": "Tiburones de la Guaira",
+      "fecha": "2027-01-03",
+      "hora": "01:00",
+      "canales": [
+        "BeisbolPlay"
       ]
     },
     {
@@ -3287,6 +2912,19 @@
       ]
     },
     {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Leones del Caracas vs Águilas del Zulia",
+      "local": "Leones del Caracas",
+      "visitante": "Águilas del Zulia",
+      "fecha": "2027-01-03",
+      "hora": "22:00",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
       "deporte": "Fútbol Americano",
       "competicion": "NFL",
       "ronda": "Liga Regular",
@@ -3350,6 +2988,584 @@
       "hora": "23:30",
       "canales": [
         "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "WTA Torneo de Auckland",
+      "ronda": null,
+      "evento": "1ª Ronda WTA 250",
+      "local": null,
+      "visitante": null,
+      "fecha": "2027-01-04",
+      "hora": "00:00",
+      "canales": [
+        "WTA TV"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "New York Rangers vs Columbus Blue Jackets",
+      "local": "New York Rangers",
+      "visitante": "Columbus Blue Jackets",
+      "fecha": "2027-01-04",
+      "hora": "00:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Orlando Magic vs Memphis Grizzlies",
+      "local": "Orlando Magic",
+      "visitante": "Memphis Grizzlies",
+      "fecha": "2027-01-04",
+      "hora": "00:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Béisbol",
+      "competicion": "LVBP",
+      "ronda": null,
+      "evento": "Tigres de Aragua vs Tiburones de la Guaira",
+      "local": "Tigres de Aragua",
+      "visitante": "Tiburones de la Guaira",
+      "fecha": "2027-01-04",
+      "hora": "00:30",
+      "canales": [
+        "BeisbolPlay"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "J. Lehecka vs F. Marozsan",
+      "local": "J. Lehecka",
+      "visitante": "F. Marozsan",
+      "fecha": "2027-01-04",
+      "hora": "00:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "St. Louis Blues vs Calgary Flames",
+      "local": "St. Louis Blues",
+      "visitante": "Calgary Flames",
+      "fecha": "2027-01-04",
+      "hora": "01:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Toronto Raptors vs Los Angeles Lakers",
+      "local": "Toronto Raptors",
+      "visitante": "Los Angeles Lakers",
+      "fecha": "2027-01-04",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Washington Wizards vs Los Angeles Clippers",
+      "local": "Washington Wizards",
+      "visitante": "Los Angeles Clippers",
+      "fecha": "2027-01-04",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Houston Rockets vs Cleveland Cavaliers",
+      "local": "Houston Rockets",
+      "visitante": "Cleveland Cavaliers",
+      "fecha": "2027-01-04",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Minnesota Timberwolves vs San Antonio Spurs",
+      "local": "Minnesota Timberwolves",
+      "visitante": "San Antonio Spurs",
+      "fecha": "2027-01-04",
+      "hora": "01:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NCAA",
+      "ronda": null,
+      "evento": "Northwestern vs Minnesota",
+      "local": "Northwestern",
+      "visitante": "Minnesota",
+      "fecha": "2027-01-04",
+      "hora": "01:30",
+      "canales": [
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Torneo de Brisbane",
+      "ronda": null,
+      "evento": "1ª Ronda ATP 250",
+      "local": null,
+      "visitante": null,
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "ATP Tennis TV"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Anaheim Ducks vs Philadelphia Flyers",
+      "local": "Anaheim Ducks",
+      "visitante": "Philadelphia Flyers",
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Ishockey",
+      "competicion": "NHL",
+      "ronda": "Liga Regular",
+      "evento": "Seattle Kraken vs Vancouver Canucks",
+      "local": "Seattle Kraken",
+      "visitante": "Vancouver Canucks",
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "Disney+"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "WTA Torneo de Brisbane",
+      "ronda": null,
+      "evento": "1ª Ronda WTA 500",
+      "local": null,
+      "visitante": null,
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "WTA TV"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "L. Noskova vs A. Bondar",
+      "local": "L. Noskova",
+      "visitante": "A. Bondar",
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "NBA",
+      "ronda": "Liga Regular",
+      "evento": "Oklahoma C. Thunder vs Sacramento Kings",
+      "local": "Oklahoma C. Thunder",
+      "visitante": "Sacramento Kings",
+      "fecha": "2027-01-04",
+      "hora": "02:00",
+      "canales": [
+        "NBA League Pass"
+      ]
+    },
+    {
+      "deporte": "Fútbol Americano",
+      "competicion": "NFL",
+      "ronda": "Liga Regular",
+      "evento": "New England Patriots vs Denver Broncos",
+      "local": "New England Patriots",
+      "visitante": "Denver Broncos",
+      "fecha": "2027-01-04",
+      "hora": "02:20",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "Mediaset Infinity",
+        "Cuatro"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "H. Hurkacz vs Y. Hanfmann",
+      "local": "H. Hurkacz",
+      "visitante": "Y. Hanfmann",
+      "fecha": "2027-01-04",
+      "hora": "03:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "República Checa vs Hungría",
+      "local": "República Checa",
+      "visitante": "Hungría",
+      "fecha": "2027-01-04",
+      "hora": "04:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "M. Chwalinska vs T. Korpatsch",
+      "local": "M. Chwalinska",
+      "visitante": "T. Korpatsch",
+      "fecha": "2027-01-04",
+      "hora": "04:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "Polonia vs Alemania",
+      "local": "Polonia",
+      "visitante": "Alemania",
+      "fecha": "2027-01-04",
+      "hora": "06:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "Torneo de Hong Kong",
+      "ronda": null,
+      "evento": "1ª Ronda ATP 250",
+      "local": null,
+      "visitante": null,
+      "fecha": "2027-01-04",
+      "hora": "06:30",
+      "canales": [
+        "ATP Tennis TV"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "P. Badosa vs S. Sierra",
+      "local": "P. Badosa",
+      "visitante": "S. Sierra",
+      "fecha": "2027-01-04",
+      "hora": "07:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "R. Jódar vs TM. Etcheverry",
+      "local": "R. Jódar",
+      "visitante": "TM. Etcheverry",
+      "fecha": "2027-01-04",
+      "hora": "09:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "B. Shelton vs D. Prizmic",
+      "local": "B. Shelton",
+      "visitante": "D. Prizmic",
+      "fecha": "2027-01-04",
+      "hora": "10:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "España vs Argentina",
+      "local": "España",
+      "visitante": "Argentina",
+      "fecha": "2027-01-04",
+      "hora": "11:00",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)",
+        "Teledeporte",
+        "RTVE Play"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "C. Gauff vs D. Vekic",
+      "local": "C. Gauff",
+      "visitante": "D. Vekic",
+      "fecha": "2027-01-04",
+      "hora": "11:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Tenis",
+      "competicion": "United Cup",
+      "ronda": "Fase de grupos",
+      "evento": "Estados Unidos vs Croacia",
+      "local": "Estados Unidos",
+      "visitante": "Croacia",
+      "fecha": "2027-01-04",
+      "hora": "13:30",
+      "canales": [
+        "ATP Tennis TV",
+        "Tennis Channel - Orange TV (131)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Segunda Fase",
+      "evento": "Kids&Us Manresa B vs Valencia Basket B",
+      "local": "Kids&Us Manresa B",
+      "visitante": "Valencia Basket B",
+      "fecha": "2027-01-04",
+      "hora": "16:00",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Tercera Federación",
+      "ronda": "Grupo 9",
+      "evento": "Melilla vs UDC Torredonjimeno",
+      "local": "Melilla",
+      "visitante": "UDC Torredonjimeno",
+      "fecha": "2027-01-04",
+      "hora": "16:30",
+      "canales": [
+        "TV FootballClub (Acceder)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Segunda Fase",
+      "evento": "Joventut Badalona B vs Basquet Girona B",
+      "local": "Joventut Badalona B",
+      "visitante": "Basquet Girona B",
+      "fecha": "2027-01-04",
+      "hora": "17:00",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Segunda Fase",
+      "evento": "Bilbao Basket B vs Amara Lleida",
+      "local": "Bilbao Basket B",
+      "visitante": "Amara Lleida",
+      "fecha": "2027-01-04",
+      "hora": "18:00",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)",
+        "Marca YouTube"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Hypermotion",
+      "ronda": null,
+      "evento": "Leganés vs Celta B",
+      "local": "Leganés",
+      "visitante": "Celta B",
+      "fecha": "2027-01-04",
+      "hora": "19:00",
+      "canales": [
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "DAZN (Ver en directo)",
+        "LaLiga TV M2"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Primera Federación",
+      "ronda": "Grupo 1",
+      "evento": "Bilbao Athletic vs Lugo",
+      "local": "Bilbao Athletic",
+      "visitante": "Lugo",
+      "fecha": "2027-01-04",
+      "hora": "19:00",
+      "canales": [
+        "TV FootballClub (Acceder)",
+        "FANPLAY TV",
+        "Primera Federación (M53 O125)",
+        "DAZN (Ver en directo)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Segunda Fase",
+      "evento": "UCAM Murcia CB B vs Casademont Zaragoza B",
+      "local": "UCAM Murcia CB B",
+      "visitante": "Casademont Zaragoza B",
+      "fecha": "2027-01-04",
+      "hora": "19:00",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga Endesa",
+      "ronda": "Liga Regular",
+      "evento": "Valencia Basket vs Real Madrid Baloncesto",
+      "local": "Valencia Basket",
+      "visitante": "Real Madrid Baloncesto",
+      "fecha": "2027-01-04",
+      "hora": "20:00",
+      "canales": [
+        "DAZN (Ver en directo)",
+        "M+ Vamos (11 y 50)",
+        "M+ #Vamos Bar (307)"
+      ]
+    },
+    {
+      "deporte": "Baloncesto",
+      "competicion": "Liga U",
+      "ronda": "Segunda Fase",
+      "evento": "Unicaja Málaga B vs Monbus Obradoiro B",
+      "local": "Unicaja Málaga B",
+      "visitante": "Monbus Obradoiro B",
+      "fecha": "2027-01-04",
+      "hora": "20:30",
+      "canales": [
+        "Liga U YouTube",
+        "DAZN (Ver en directo)",
+        "DAZN App Gratis (Ver gratis)"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "La Liga EA Sports",
+      "ronda": null,
+      "evento": "Real Betis vs Alavés",
+      "local": "Real Betis",
+      "visitante": "Alavés",
+      "fecha": "2027-01-04",
+      "hora": "21:00",
+      "canales": [
+        "DAZN LaLiga (M55 O113)",
+        "DAZN (Ver en directo)",
+        "LaLiga TV Bar"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "LaLiga Hypermotion",
+      "ronda": null,
+      "evento": "Eldense vs AD Ceuta",
+      "local": "Eldense",
+      "visitante": "AD Ceuta",
+      "fecha": "2027-01-04",
+      "hora": "21:00",
+      "canales": [
+        "LALIGA TV Hypermotion (M56 O120): VER PARTIDO",
+        "DAZN (Ver en directo)",
+        "LaLiga TV M3"
+      ]
+    },
+    {
+      "deporte": "Fútbol",
+      "competicion": "Primera Federación",
+      "ronda": "Grupo 2",
+      "evento": "Real Murcia vs Villarreal B",
+      "local": "Real Murcia",
+      "visitante": "Villarreal B",
+      "fecha": "2027-01-04",
+      "hora": "21:15",
+      "canales": [
+        "TV FootballClub (Acceder)",
+        "FANPLAY TV",
+        "Primera Federación (M53 O125)",
+        "DAZN (Ver en directo)"
       ]
     }
   ]

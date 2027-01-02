@@ -2,7 +2,7 @@
   "meta": {
     "descripcion": "Tier list de competiciones y configuracion de puntuacion para 'Destacados de hoy'. Editable a mano.",
     "instrucciones": "tier: S/A/B/C/D. Edita libremente. 'por_revisar':true marca competiciones anadidas automaticamente que conviene revisar; puedes quitar esa marca cuando la valides.",
-    "actualizado": "2027-01-01T05:27:43"
+    "actualizado": "2027-01-02T04:55:17"
   },
   "config": {
     "puntos_por_tier": {
@@ -2595,6 +2595,21 @@
       "por_revisar": true
     },
     "WTA Torneo de Brisbane": {
+      "deporte": "Tenis",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Torneo de Brisbane": {
+      "deporte": "Tenis",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "Torneo de Hong Kong": {
+      "deporte": "Tenis",
+      "tier": "C",
+      "por_revisar": true
+    },
+    "WTA Torneo de Auckland": {
       "deporte": "Tenis",
       "tier": "C",
       "por_revisar": true
